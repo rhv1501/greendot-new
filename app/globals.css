@@ -1,26 +1,249 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --gd-bg-alabaster: #F7F5F0;
+  --gd-bg-stone: #EFECE6;
+  --gd-bg-dark: #111614;
+  --gd-bg-dark-elevated: #181F1C;
+  --gd-ink: #141816;
+  --gd-ink-muted: #5C6460;
+  --gd-ink-light: #F7F5F0;
+  --gd-ink-light-muted: #9EA8A2;
+  --gd-accent: #1B4D3E;
+  --gd-accent-soft: #3A7D66;
+  --gd-hairline: #DDD8CE;
+  --gd-hairline-dark: rgba(247, 245, 240, 0.14);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-alabaster: var(--gd-bg-alabaster);
+  --color-stone: var(--gd-bg-stone);
+  --color-monolith: var(--gd-bg-dark);
+  --color-monolith-elevated: var(--gd-bg-dark-elevated);
+  --color-ink: var(--gd-ink);
+  --color-ink-muted: var(--gd-ink-muted);
+  --color-ink-light: var(--gd-ink-light);
+  --color-ink-light-muted: var(--gd-ink-light-muted);
+  --color-accent: var(--gd-accent);
+  --color-accent-soft: var(--gd-accent-soft);
+  --color-hairline: var(--gd-hairline);
+  --font-serif: var(--gd-font-serif), Georgia, serif;
+  --font-sans: var(--gd-font-sans), system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    background-color: var(--gd-bg-alabaster);
+    color: var(--gd-ink);
+    font-family: var(--gd-font-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background-color: var(--gd-bg-alabaster);
+    color: var(--gd-ink);
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .gd-serif {
+    font-family: var(--gd-font-serif), Georgia, serif;
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  a, button, summary, input, select, textarea {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--gd-accent);
+    outline-offset: 3px;
+  }
+
+  .gd-dark-band :focus-visible {
+    outline-color: var(--gd-ink-light);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Visually hidden utility (keeps skip link focusable and visible on focus) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 100;
+  background-color: var(--gd-bg-dark);
+  color: var(--gd-ink-light);
+  padding: 0.75rem 1.25rem;
+  border-radius: 2px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Architectural Container & Section Rhythm */
+.gd-container {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .gd-container {
+    padding-inline: 2.5rem;
+  }
+}
+
+.gd-section {
+  padding-block: 3rem;
+}
+
+@media (min-width: 768px) {
+  .gd-section {
+    padding-block: 6.5rem;
+  }
+}
+
+/* Fluid Architectural Type Scale */
+.gd-h1 {
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+}
+
+.gd-h2 {
+  font-size: clamp(2.25rem, 4.2vw, 3.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.gd-h3 {
+  font-size: clamp(1.5rem, 2.2vw, 1.85rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.gd-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.gd-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Interactive Tactile Hygiene (Capability-Gated Hovers) */
+.gd-interactive {
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.gd-interactive:active {
+  transform: scale(0.98);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .gd-card-hover:hover .gd-card-img {
+    transform: scale(1.03);
+  }
+}
+
+/* Form Controls: Prevent iOS Zoom & Ensure 48px Touch Targets */
+.gd-input,
+.gd-select,
+.gd-textarea {
+  font: inherit;
+  font-size: max(1rem, 1em);
+  min-height: 48px;
+  width: 100%;
+  background-color: var(--gd-bg-alabaster);
+  color: var(--gd-ink);
+  border: 1px solid var(--gd-hairline);
+  border-radius: 2px;
+  padding: 0.75rem 0.875rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.gd-input:focus,
+.gd-select:focus,
+.gd-textarea:focus {
+  border-color: var(--gd-accent);
+  background-color: #ffffff;
+  outline: none;
+}
+
+.gd-input[aria-invalid="true"],
+.gd-select[aria-invalid="true"],
+.gd-textarea[aria-invalid="true"] {
+  border-color: #b91c1c;
+}
+
+/* Native Details / Summary Accordion (Modern Web Guidance) */
+.gd-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.gd-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.gd-faq-item::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.gd-faq-item:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gd-faq-item::details-content {
+    transition: block-size 0.28s ease-in-out, content-visibility 0.28s ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}
+
+/* Horizontal touch-momentum scroll for sector pills */
+.gd-scroll-pills {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.gd-scroll-pills::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hero subtle Ken Burns ambient motion when video fallback poster is shown */
+@keyframes gdHeroBreath {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gd-hero-media {
+    animation: gdHeroBreath 24s ease-in-out infinite alternate;
+  }
 }

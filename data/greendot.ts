@@ -12,11 +12,15 @@ export const BRAND = {
   tagline: 'Build & Interiors',
   domain: 'https://greendotbuild.com',
   email: 'enquiry@greendotbuild.com',
+  phoneDisplay: '+91 81481 30116',
+  phoneHref: 'tel:+918148130116',
+  whatsappHref:
+    'https://wa.me/918148130116?text=Hi%20GreenDot%2C%20I%20would%20like%20to%20discuss%20a%20project.',
   region: 'Chennai, Tamil Nadu',
   areaServed: ['Chennai', 'Tamil Nadu', 'South India'],
   founder: 'Hakash R',
   philosophy:
-    'Sustainable solutions. Defined timelines. Agreed costs. End-to-end execution.',
+    'Sustainable solutions. Defined timelines. End-to-end execution.',
 } as const;
 
 export const HERO_SLIDES = [
@@ -24,20 +28,20 @@ export const HERO_SLIDES = [
     id: 'prefab',
     theme: 'dark' as const,
     tag: 'Prefab Architecture',
-    eyebrow: 'Chennai & South India · Ready-Made Spaces',
-    headline: 'Build the extra space you need—without the 6-month mess.',
-    lead: 'Strong, lightweight steel-and-insulated rooms built in 3 to 4 weeks. Safe for rooftops, cafés, and open plots, with a fixed budget agreed before we start.',
+    eyebrow: 'Chennai & South India · Custom Prefab Spaces',
+    headline: 'Build the space you need without the 6-month mess.',
+    lead: 'Strong, lightweight steel-and-insulated rooms built on time with no delays. Perfect for rooftops, cafés, and open plots, with clear scope and timelines agreed before we start.',
     image: '/images/hero-architectural.jpg',
     alt: 'Modern prefabricated steel and glass rooftop pavilion at dusk in Chennai',
     secondaryCta: {
-      label: 'How Prefab Works',
+      label: 'See how it works →',
       href: '#prefab',
     },
     metrics: [
-      { value: '75%', label: 'Lighter on Your Roof' },
-      { value: '3–4 wks', label: 'Ready to Move In' },
-      { value: 'Cooler', label: 'Heat-Blocking Walls' },
-      { value: '100+', label: 'Sites Completed' },
+      { value: '65%', label: 'Lighter vs. Brick & RCC' },
+      { value: '4–8 wks', label: 'Up to 600 Sq.Ft · 8–12 Larger' },
+      { value: '25–40%', label: 'Lower Cooling Load vs. Brick' },
+      { value: '100+', label: 'Sites Delivered' },
     ],
   },
   {
@@ -45,8 +49,8 @@ export const HERO_SLIDES = [
     theme: 'light' as const,
     tag: 'Interior Fit-Outs',
     eyebrow: 'Complete Interiors · Homes, Cafés & Offices',
-    headline: 'Interiors that look great and feel peaceful.',
-    lead: 'From custom woodwork and sound-absorbing ceilings to hidden wiring and lighting—we finish every corner so your space is ready to use on day one.',
+    headline: 'Spaces that feel like they belong.',
+    lead: 'Thoughtfully crafted interiors for homes, cafés and offices, finished so you can simply walk in and begin.',
     image: '/images/interior-fitout.jpg',
     alt: 'Bespoke commercial and residential interior fit-out with warm oak acoustic ceiling and custom joinery',
     imageCaption: 'Warm timber ceilings, custom storage & clean recessed lighting',
@@ -55,56 +59,62 @@ export const HERO_SLIDES = [
       href: '#interiors',
     },
     metrics: [
-      { value: 'One Team', label: 'Design to Handover' },
-      { value: 'Custom', label: 'Woodwork & Storage' },
-      { value: 'Clean', label: 'Hidden Wires & Pipes' },
-      { value: 'Fixed', label: 'Budget Agreed Upfront' },
+      { value: 'One Roof', label: 'Design to Handover' },
+      { value: 'Precise', label: 'Joinery & Smart Storage' },
+      { value: 'Clean', label: 'Concealed Wires & Connections' },
+      { value: 'Reliable', label: 'Quality & Workmanship' },
     ],
   },
   {
     id: 'turnkey',
     theme: 'forest' as const,
     tag: 'Turnkey Delivery',
-    eyebrow: 'Outside to Inside · Single-Point Team',
-    headline: 'One team handles everything, from empty space to keys.',
-    lead: 'No chasing separate masons, fabricators, and interior carpenters. We build the structure and finish the interiors together—on time and on budget.',
+    eyebrow: 'One Team · Start to Finish',
+    headline: 'You dream it. We build it, and hand you the keys—ready to begin.',
+    lead: 'Skip the stress of juggling masons, fabricators and carpenters. One team builds the structure and finishes the interiors, with a price and a finish date you’ll know before we begin.',
     image: '/images/turnkey-integration.jpg',
     alt: 'Seamless architectural transition from exterior steel-and-glass veranda to warm finished interior lounge',
+    primaryCtaLabel: 'Talk to our team →',
     secondaryCta: {
       label: 'See How We Deliver',
       href: '#turnkey',
     },
     metrics: [
-      { value: '1 Point', label: 'Of Contact' },
-      { value: 'Outside + In', label: 'Built Together' },
-      { value: 'Agreed', label: 'Price & Finish Date' },
-      { value: 'South India', label: 'Chennai & Beyond' },
+      { value: 'Single Point', label: 'From Plan to Keys' },
+      { value: 'One Call', label: 'For Every Question' },
+      { value: 'Agreed', label: 'Before We Begin' },
+      { value: 'South India', label: 'Where We Build' },
     ],
   },
 ] as const;
 
 export const HERO_METRICS = [
-  { value: '75%', label: 'Lighter on Your Roof' },
-  { value: '3–4 wks', label: 'Ready to Move In' },
-  { value: 'Cooler', label: 'Heat-Blocking Walls' },
-  { value: '100+', label: 'Sites Completed' },
+  { value: '65%', label: 'Lighter vs. Brick & RCC' },
+  { value: '4–8 wks', label: 'Up to 600 Sq.Ft · 8–12 Larger' },
+  { value: '50–100mm', label: 'Insulated PUF Wall Core' },
+  { value: '100+', label: 'Sites Delivered' },
 ] as const;
 
 export const CONTRAST_LEDGER = [
   {
     dimension: 'Wait Time',
     conventional: '6+ months of cement curing & rain delays',
-    greendot: '3–4 weeks clean, dry build on your site',
+    greendot: '4–8 weeks (up to 600 sq.ft) · 8–12 weeks (larger builds)',
   },
   {
     dimension: 'Weight on Roof',
     conventional: 'Heavy brick walls that risk ceiling cracks',
-    greendot: '75% lighter build that stays safe on your terrace',
+    greendot: 'Up to 65% lighter vs. brick & RCC—safe on your terrace',
   },
   {
-    dimension: 'Budget Surprises',
-    conventional: 'Rough quotes that jump 25–40% mid-way',
-    greendot: 'Written price list agreed before work starts',
+    dimension: 'Heat & AC Load',
+    conventional: 'Uninsulated 9-inch brick (~0.45+ W/m²K U-value)',
+    greendot: '50–100mm PUF (~0.21–0.41 W/m²K) · 25–40% lower AC load',
+  },
+  {
+    dimension: 'Scope & Cost Clarity',
+    conventional: 'Rough quotes that escalate mid-way',
+    greendot: 'Transparent estimate and scope agreed before work starts',
   },
   {
     dimension: 'Who’s Responsible',
@@ -138,22 +148,22 @@ export const INTERIOR_PILLARS = [
 
 export const PREFAB_ADVANTAGES = [
   {
-    metric: '75% Lighter',
+    metric: '65% Lighter',
     title: 'Safe for Existing Rooftops',
     detail:
-      'Because our steel-and-panel walls weigh a fraction of red brick and concrete, you can add a terrace room without overloading your house.',
+      'PUF panels weigh ~10–15 kg/m² vs. 200–300 kg/m² for brick, and LGSF structures are up to 65% lighter than RCC—reducing foundation costs by 20–40% and protecting your terrace.',
   },
   {
-    metric: '3–4 Weeks',
-    title: 'Fast Build, Zero Cement Mess',
+    metric: '4–8 / 8–12 Wks',
+    title: 'Fast Dry Assembly, Minimal Mess',
     detail:
-      'Parts are precision-made off-site while your space is prepped, so on-site assembly is quick, quiet, and unaffected by rain delays.',
+      'Up to 600 sq.ft builds finish in 4–8 weeks and larger builds in 8–12 weeks—parts are prepared off-site while your space is prepped.',
   },
   {
-    metric: 'Stays Cool',
+    metric: '25–40% Less AC',
     title: 'Built for Chennai Heat',
     detail:
-      'Thick insulated wall and roof panels block harsh summer heat—keeping your room comfortable and cutting down AC power bills.',
+      '50–100mm PUF roof and wall panels (0.21–0.41 W/m²K) and insulated LGSF cavities deliver 2–3× the thermal resistance of a 9-inch brick wall—cutting cooling energy by 25–40%.',
   },
   {
     metric: 'Fits Tight Spots',
@@ -167,23 +177,23 @@ export const PREFAB_ENVELOPE_LAYERS = [
   {
     layer: 'Strong Steel Frame',
     role: 'Hidden Skeleton',
-    spec: 'Rust-Proof Galvanized Steel',
+    spec: 'Galvanized Steel (AZ150 Corrosion-Resistant)',
     detail:
-      'A high-strength steel frame precision-cut to your room size—giving full structural safety at a fraction of brick weight.',
+      'A high-strength galvanized steel frame that doesn’t rust—precision-cut to your room size for structural safety at a fraction of brick weight.',
   },
   {
     layer: 'Heat-Blocking Core',
-    role: 'Cool & Quiet Walls',
-    spec: 'Thick Insulated Sandwich Panels',
+    role: 'Cool & Quiet Walls + Roof',
+    spec: '50–100mm PUF Panels (0.21–0.41 W/m²K)',
     detail:
-      'Locked-in insulation panels that keep summer heat out, reduce outside traffic noise, and stop monsoon water leaks.',
+      'Interlocking PUF wall and roof panels outperform 9-inch brick (~0.45+ W/m²K) to block roof heat gain, cut AC energy by 25–40%, and seal joints against monsoon rain.',
   },
   {
     layer: 'Weatherproof Outer Wall',
     role: 'Tough Exterior',
-    spec: 'Termite-Proof & Fire-Safe Boards',
+    spec: 'Fibre-Cement Boards (Fire, Termite & Weather Resistant)',
     detail:
-      'Solid exterior boards built to handle coastal salt air, harsh sun, and heavy South Indian monsoons without peeling or cracking.',
+      'Non-combustible fibre-cement exterior boards that are fire-safe, termite-resistant, and weather-durable against coastal salt air and monsoons.',
   },
   {
     layer: 'Smooth Interior Finish',
@@ -198,29 +208,24 @@ export const TURNKEY_CONTINUUM = [
   {
     title: 'Built Together, Not in Pieces',
     description:
-      'We plan the structure and the interiors at the same time—so you never get stuck waiting for one contractor to finish before the next starts.',
+      'We plan the structure and the interiors at the same time—so you never wait for one contractor to finish before the next starts.',
   },
   {
     title: 'No Messy Wires or Pipes',
     description:
-      'Electrical conduits, AC lines, and plumbing are planned into the walls before closing, keeping every room clean and clutter-free.',
+      'Electrical conduits, AC lines, and plumbing are routed inside the walls before closing, keeping every room clean and clutter-free.',
   },
   {
-    title: 'Clear Price List Upfront',
+    title: 'Tested Before Key Handover',
     description:
-      'From steel strength and wall insulation to flooring, lights, and woodwork, every cost is written down clearly before work begins.',
-  },
-  {
-    title: 'Ready-to-Use Handover',
-    description:
-      'One project team manages fabrication, installation, and finishing—handing over the keys only after testing every switch and tap.',
+      'We inspect every light, switch, pipe, and weather seal together with you before handing over the keys.',
   },
 ] as const;
 
 export const TYPOLOGIES: SpaceTypology[] = [
   {
     index: '01',
-    eyebrow: 'ROOFTOP EXTENSIONS · 75% LIGHTER',
+    eyebrow: 'ROOFTOP EXTENSIONS · 65% LIGHTER',
     title: 'Terrace Studios & Slab Additions',
     description:
       'Lightweight rooftop workspace, gym, or guest suite engineered to rest over existing column points without overloading terrace slabs.',
@@ -232,7 +237,7 @@ export const TYPOLOGIES: SpaceTypology[] = [
   },
   {
     index: '02',
-    eyebrow: 'CAFÉS & COMMERCIAL · 3–4 WEEKS',
+    eyebrow: 'CAFÉS & COMMERCIAL · 8–12 WEEKS',
     title: 'Fast-Track Dining & QSR Pavilions',
     description:
       'Factory-fabricated dry assembly minimizes pre-opening rental burn while integrating commercial kitchen MEP conduits from day one.',
@@ -247,7 +252,7 @@ export const TYPOLOGIES: SpaceTypology[] = [
     eyebrow: 'FARMHOUSES & STAYS · R-18+ THERMAL',
     title: 'Coastal Retreats & Eco-Cottages',
     description:
-      'Built with corrosion-resistant galvanized steel and moisture-proof weatherboards engineered for coastal humidity and monsoon rain.',
+      'Built with corrosion-resistant galvanized steel and weather-resistant fibre-cement boards engineered for coastal humidity and monsoon rain.',
     specTag: 'Hybrid Steel + PUF + Acoustic Timber',
     image: {
       url: '/images/typology-farmhouse.jpg',
@@ -256,7 +261,7 @@ export const TYPOLOGIES: SpaceTypology[] = [
   },
   {
     index: '04',
-    eyebrow: 'WORKSPACES & INTERIORS · TURNKEY BOQ',
+    eyebrow: 'WORKSPACES & INTERIORS · TURNKEY',
     title: 'Commercial Annexes & Fit-Outs',
     description:
       'Quiet, acoustically insulated office annexes and standalone commercial interior fit-outs delivered by one accountable team.',
@@ -270,17 +275,121 @@ export const TYPOLOGIES: SpaceTypology[] = [
 
 export const PROJECTS: ProjectCaseStudy[] = [
   {
+    slug: 'magizh-clinic-vadaperumbakkam',
+    title: 'Magizh Multispeciality Clinic',
+    status: 'Completed Project',
+    sector: 'commercial',
+    sectorLabel: 'Turnkey Interiors',
+    location: 'Vadaperumbakkam, Madhavaram, Chennai',
+    summary:
+      'A 1,200 sq.ft empty building shell, turned into a fully equipped, high-traffic neighbourhood clinic in about six weeks.',
+    system: 'Turnkey Interiors + MS Mezzanine',
+    area: '1,200 Sq.Ft',
+    handover: '6 Weeks',
+    timelineStatus: 'Completed within the 45-day timeline (10 Aug 2026 – 20 Sep 2026)',
+    timelineDetail:
+      'Area 1,200 sq.ft · Ceiling height 16 ft · Scope Turnkey interiors with mezzanine · Started 10 Aug 2026 · Handed over 20 Sep 2026',
+    image: {
+      url: '/images/projects/magizh-clinic/cover.jpg',
+      alt: 'Magizh Multispeciality Clinic reception and fluted timber feature wall in Vadaperumbakkam, Chennai',
+      caption:
+        'Reception desk and vertical fluted timber feature wall with concealed LED lighting.',
+    },
+    problem:
+      'The client needed a fully working multispeciality clinic for Vadaperumbakkam, Madhavaram—where residents previously had no quick access to medical support nearby—in a building that was an empty shell. Every room, service, and finish had to be planned and built within a fixed 45-day timeline.',
+    siteCondition:
+      'Empty building with walls only, 1,200 sq.ft floor area and 16 ft ceiling height. Work ran on a temporary electrical connection with frequent power cuts.',
+    clientRequirement:
+      'Make the most of the space and its 16 ft height, and open as a fully functional clinic within 45 days.',
+    engineeringApproach:
+      'GreenDot used the ceiling height to add a customised, structurally designed mild-steel (MS) mezzanine, reached by an MS staircase. It holds the lab, storage room, admin room, and changing room, adding usable area without enlarging the footprint. The ground floor was planned for patient-facing areas: reception, an X-ray room with lead-shielded doors, a procedure room, a physiotherapy room, consultation rooms for orthopaedics and paediatrics, and a pharmacy with direct access from outside.',
+    executionHighlights: [
+      'Structurally designed MS mezzanine with MS staircase for the lab, storage, admin, and changing rooms',
+      'Gypsum partitions and tile flooring across the clinic',
+      'Concealed wiring and service lines, with a 1-ton AC in every room',
+      'X-ray room fitted with lead sheets layered into the doors for radiation shielding, as per norms',
+      'Reception and waiting area planned for 15 patients',
+      'Work on a temporary power connection with frequent outages, run in planned shifts of over 20 hours a day under a safety-first site schedule',
+      'Full quality checks and deep cleaning completed before handover',
+    ],
+    result:
+      'A fully functional, high-traffic neighbourhood clinic, handed over on 20 September 2026 after final quality checks and deep cleaning, exactly as the client envisioned.',
+    video: {
+      url: '/images/projects/magizh-clinic/process-reel.mp4',
+      title: 'Magizh Clinic — 45-Day Turnkey Execution Reel',
+      caption:
+        'From an empty 16 ft shell to a functional multispeciality clinic with MS mezzanine, X-ray shielding, and custom interiors.',
+    },
+    gallery: [
+      {
+        url: '/images/projects/magizh-clinic/floor-plan.jpg',
+        alt: 'Magizh Multispeciality Clinic architectural floor plan and AERB X-ray room layout',
+        caption:
+          'Clinic floor plan: reception, consultation rooms, physio, procedure room, pharmacy, and lead-shielded X-ray suite.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/reception-spec-sheet.jpg',
+        alt: 'Magizh Multispeciality Clinic reception fluted panel and LED specification sheet',
+        caption:
+          'Reception feature wall specification: fluted panels with concealed 3000K aluminium LED profiles.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/site-shell-steel.jpg',
+        alt: 'Empty 16 ft shell with fabricated mild-steel mezzanine beams on site',
+        caption:
+          'Empty 1,200 sq.ft shell with fabricated mild-steel (MS) mezzanine sections arriving on site.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/steel-delivery-shell.jpg',
+        alt: 'MS mezzanine steel members staged inside the clinic shell',
+        caption:
+          'Custom mild-steel structural beams staged for mezzanine erection.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/partitions-mezzanine.jpg',
+        alt: 'Gypsum partitions and MS mezzanine staircase framing in progress',
+        caption:
+          'MS mezzanine framing, staircase, and gypsum partition walls taking shape.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/fluted-led-install.jpg',
+        alt: 'Fluted timber wall with vertical LED strip lighting installation',
+        caption:
+          'Vertical LED strip lighting being fitted into the reception fluted wall.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/joinery-level-check.jpg',
+        alt: 'Spirit level alignment check on fluted timber paneling',
+        caption:
+          'Precision spirit-level alignment check during fluted panel installation.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/reception-fluted-wall.jpg',
+        alt: 'Installed fluted timber reception wall with concealed LED strips and Magizh logo',
+        caption:
+          'On-site installation of the fluted timber reception feature wall and integrated LED strips.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/exterior-signage.jpg',
+        alt: 'Illuminated Magizh Multispeciality Clinic exterior signage at dusk',
+        caption:
+          'Exterior signage installation ahead of clinic launch in Vadaperumbakkam.',
+      },
+    ],
+  },
+  {
     slug: 'urban-rooftop-studio-anna-nagar',
     title: 'Urban Rooftop Studio & Workspace',
+    status: 'Concept Design',
     sector: 'rooftop',
     sectorLabel: 'Rooftop Studios',
     location: 'Anna Nagar, Chennai',
     summary:
-      'A quiet 600 sq.ft. rooftop office built safely over an existing home in 3–4 weeks, with zero cement mess.',
+      'A quiet 600 sq.ft. rooftop office concept designed to build safely over an existing home in 4–8 weeks, with minimal site mess.',
     system: 'Steel + Insulated Walls',
     area: '600 Sq.Ft',
-    handover: '3–4 Weeks',
-    timelineStatus: 'Completed on schedule as per agreed project milestone plan',
+    handover: '4–8 Weeks',
+    timelineStatus: 'Estimated turnkey schedule for builds up to 600 sq.ft',
     image: {
       url: '/images/typology-rooftop.jpg',
       alt: 'Urban Rooftop Studio and Workspace in Anna Nagar, Chennai',
@@ -301,20 +410,21 @@ export const PROJECTS: ProjectCaseStudy[] = [
       'Durable commercial flooring and energy-efficient LED lighting',
     ],
     result:
-      'A sleek, cool rooftop workspace with 75% less weight than a brick room and strong summer heat protection.',
+      'A sleek, cool rooftop workspace up to 65% lighter than a brick-and-RCC room, with strong summer heat protection.',
   },
   {
     slug: 'boutique-garden-cafe-chennai',
     title: 'Boutique Garden Café Enclosure',
+    status: 'Concept Design',
     sector: 'cafes',
     sectorLabel: 'Cafés & Retail',
     location: 'Chennai',
     summary:
-      'A bright, open-span steel and glass café with full kitchen wiring and counter interiors—built in 4 weeks to open fast.',
+      'A bright, open-span steel and glass café concept with full kitchen wiring and counter interiors—engineered for an 8–12 week turnkey build.',
     system: 'Clear-Span Steel + Glass',
     area: '1,150 Sq.Ft',
-    handover: '4 Weeks',
-    timelineStatus: 'Executed within planned commercial timeline',
+    handover: '8–12 Weeks',
+    timelineStatus: 'Estimated turnkey schedule for larger builds',
     image: {
       url: '/images/typology-cafe.jpg',
       alt: 'Boutique Garden Café Enclosure in Chennai',
@@ -331,7 +441,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
       'GreenDot designed a clear-span steel frame with tall glass apertures, wood-grain external paneling, and an integrated kitchen utility plan.',
     executionHighlights: [
       'Modular steel frame erected over reinforced concrete pad footings',
-      'Fire-safe partition walls separating kitchen and guest areas',
+      'Fire-resistant fibre-cement partition walls separating kitchen and guest areas',
       'Heavy-duty utility rough-ins for espresso machines, refrigeration, and drainage',
       'Custom counter woodwork, pendant lighting, and non-slip commercial flooring',
     ],
@@ -341,15 +451,16 @@ export const PROJECTS: ProjectCaseStudy[] = [
   {
     slug: 'coastal-weekend-farmhouse-ecr',
     title: 'Coastal Weekend Farmhouse',
+    status: 'Concept Design',
     sector: 'hospitality',
     sectorLabel: 'Coastal Farmhouses',
     location: 'East Coast Road (ECR)',
     summary:
-      'An elevated coastal getaway with shaded veranda decks, built with rust-proof steel and weatherboards for sea breeze and rain.',
+      'An elevated coastal getaway concept with shaded veranda decks, using galvanized steel and weather-resistant fibre-cement boards.',
     system: 'Hybrid Steel + Insulated Panels',
     area: '1,400 Sq.Ft',
-    handover: '5 Weeks',
-    timelineStatus: 'Delivered as per scheduled milestone agreement',
+    handover: '8–12 Weeks',
+    timelineStatus: 'Estimated turnkey schedule for larger builds',
     image: {
       url: '/images/typology-farmhouse.jpg',
       alt: 'Coastal Weekend Farmhouse along East Coast Road, Tamil Nadu',
@@ -362,7 +473,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     clientRequirement:
       'A spacious 2-bedroom farmhouse with high vaulted ceilings, wide shaded verandas, low maintenance exterior, and rapid site handover.',
     engineeringApproach:
-      'GreenDot engineered a galvanized steel structure anchored to pier foundations. Moisture-proof fibre cement weatherboard cladding was combined with insulated roof panels to combat coastal humidity.',
+      'GreenDot engineered a galvanized steel structure anchored to pier foundations. Weather- and termite-resistant fibre cement weatherboard cladding was combined with insulated roof panels to combat coastal humidity.',
     executionHighlights: [
       'Raised foundation to keep the structure above ground moisture',
       'High-tensile galvanized steel framing designed for coastal wind speeds',
@@ -375,15 +486,16 @@ export const PROJECTS: ProjectCaseStudy[] = [
   {
     slug: 'commercial-design-studio-annex',
     title: 'Commercial Design Studio Annex',
+    status: 'Concept Design',
     sector: 'commercial',
     sectorLabel: 'Studio Annexes',
     location: 'Chennai',
     summary:
-      'A quiet, sound-insulated courtyard office extension assembled cleanly without disturbing ongoing office work.',
+      'A quiet, sound-insulated courtyard office extension concept assembled cleanly without disturbing ongoing office work.',
     system: 'Steel + Acoustic Interiors',
     area: '950 Sq.Ft',
-    handover: '4 Weeks',
-    timelineStatus: 'Completed on schedule',
+    handover: '8–12 Weeks',
+    timelineStatus: 'Estimated turnkey schedule for larger builds',
     image: {
       url: '/images/typology-workspace.jpg',
       alt: 'Commercial Design Studio Annex in Chennai',
@@ -398,7 +510,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     engineeringApproach:
       'GreenDot utilized high-density insulated wall panels lined internally with acoustic drywall to insulate against urban traffic and courtyard noise.',
     executionHighlights: [
-      'Quiet off-site panel assembly with zero dust or heavy masonry noise on site',
+      'Quiet off-site panel assembly with minimal dust or masonry noise on site',
       'Double-glazed glass window units for natural light and sound dampening',
       'Concealed networking channels and modular wall outlets',
       'Seamless ceiling grid with recessed LED task lighting',
@@ -416,7 +528,8 @@ export const SYSTEMS: EngineeringSystem[] = [
     description:
       'Precision cold-formed high-tensile galvanized steel sections engineered via CAD to eliminate structural dead-weight overload on existing terrace slabs and challenging plots.',
     highlights: [
-      '75% lighter structural dead weight than conventional RCC and brick masonry',
+      'Up to 65% lighter structural dead weight than conventional RCC and brick masonry',
+      'Insulated LGSF cavity walls deliver 2–3× the thermal resistance of 230mm brick (~20–30% lower AC load)',
       'AZ150 Galvalume corrosion protection suited for Chennai coastal humidity',
       'Factory pre-punched service channels for clean electrical & plumbing routing',
     ],
@@ -434,13 +547,14 @@ export const SYSTEMS: EngineeringSystem[] = [
     description:
       'High-density polyurethane foam insulated wall and roof panels designed to reject South India’s intense solar heat gain while maintaining clean acoustic separation.',
     highlights: [
-      'Continuous interlocking joints prevent monsoon water ingress and thermal bridging',
-      'Dramatically reduces indoor HVAC cooling load on sun-exposed rooftops',
+      '50mm (~0.41 W/m²K) to 100mm (~0.21 W/m²K) U-values—cutting cooling/HVAC energy by 25–40% vs. uninsulated brick',
+      'Insulated PUF roof panels block overhead solar heat gain far better than uninsulated metal sheets',
+      'Continuous interlocking joints help prevent monsoon water ingress and thermal bridging',
       'Dry bolted assembly eliminates wet plastering and site curing delays',
     ],
     specs: [
       { label: 'Core Density', value: '40 ± 2 kg/m³ Rigid PUF' },
-      { label: 'Conductivity', value: '0.022 W/mK' },
+      { label: 'U-Value (50–100mm)', value: '0.41 – 0.21 W/m²K' },
       { label: 'Panel Thickness', value: '50mm – 100mm' },
       { label: 'Acoustic Drop', value: '32–38 dB STC' },
     ],
@@ -454,13 +568,13 @@ export const SYSTEMS: EngineeringSystem[] = [
     highlights: [
       'Single-point accountability from structural steel to custom joinery and MEP',
       'Architectural finishes indistinguishable from luxury conventional builds',
-      'Engineered around your exact spatial brief, site access, and locked BOQ',
+      'Engineered around your exact spatial brief, site access, and project scope',
     ],
     specs: [
       { label: 'Assembly Model', value: 'Dry Bolted Turnkey' },
       { label: 'Thermal Core', value: 'PUF + Rockwool Cavity' },
       { label: 'Glazing Spec', value: 'Double-Glazed Low-E' },
-      { label: 'Total Handover', value: '3–5 Weeks Complete' },
+      { label: 'Total Handover', value: '4–8 Wks (≤600 sq.ft) · 8–12 Wks (Larger)' },
     ],
   },
 ];
@@ -501,22 +615,42 @@ export const FAQS: FaqItem[] = [
   {
     question: 'How is GreenDot different from regular civil contractors?',
     answer:
-      'Regular construction often means chasing multiple contractors, long cement-curing delays, and surprise price hikes mid-way. GreenDot gives you one team, a clear written price list before we start, and a fast, clean build.',
+      'Regular construction often means chasing multiple contractors, long cement-curing delays, and surprise escalations mid-way. GreenDot gives you one accountable team, transparent estimates, and a fast, clean build.',
   },
   {
     question: 'Is a prefabricated room hot or noisy inside?',
     answer:
-      'No. Unlike basic metal sheds, our walls and roofs are built with thick heat-blocking insulation, sound-dampening linings, and quality glass windows—keeping your space cool in Chennai summers and quiet inside.',
+      'No. Unlike uninsulated metal sheds, we use 50–100mm PUF roof and wall panels (U-value ~0.21–0.41 W/m²K vs. ~0.45+ W/m²K for 9-inch brick) and insulated LGSF cavity walls—delivering 2–3× the thermal resistance of brick and cutting AC cooling energy by 25–40% in Chennai summers.',
   },
   {
     question: 'Will building on my terrace cause cracks downstairs?',
     answer:
-      'Our steel-and-panel structures are roughly 75% lighter than traditional brick-and-concrete walls and are placed to rest safely over your existing structural pillars. Every rooftop project starts with a site check.',
+      'Our PUF panels weigh roughly 10–15 kg/m² (vs. 200–300 kg/m² for brick) and LGSF structures are up to 65% lighter than traditional brick-and-RCC construction, resting safely over your existing structural pillars. Lighter loads also reduce foundation costs by 20–40% on new plots and improve seismic and wind performance.',
+  },
+  {
+    question: 'Do I need permission or approvals for a terrace room?',
+    answer:
+      'No heavy conventional RCC approvals are needed for most lightweight terrace additions—our structures are proven to stand strong for well over a decade while staying free from the usual approval bottlenecks of permanent brick-and-concrete builds.',
+  },
+  {
+    question: 'How does it hold up in cyclones or strong winds?',
+    answer:
+      'LGSF structures are engineered for high wind loads and are widely used in cyclone- and earthquake-prone regions due to their bolted, ductile galvanized steel frame and low dead weight.',
+  },
+  {
+    question: 'What warranty do you give?',
+    answer:
+      'We provide 10 years of structural integrity coverage, 3 years of weatherproofing and leakage protection, and 3 years of defect liability (workmanship), plus manufacturer warranties on components and finishes—backed by a written handover and warranty certificate. We also offer professional AMC support for our structures.',
+  },
+  {
+    question: 'Can the room be moved or extended later?',
+    answer:
+      'Yes. We design our structures to be future-ready, so in most cases they can be relocated or extended as your requirements evolve. Let us know your future plans and we will engineer the frame accordingly.',
   },
   {
     question: 'How long does a typical project take?',
     answer:
-      'Most projects are assembled and finished on-site in 3 to 5 weeks depending on size, site access, and interior finishes—while frame parts are prepared off-site in parallel.',
+      'Builds up to 600 sq.ft typically take 4 to 8 weeks, while larger builds take 8 to 12 weeks depending on size, site access, and interior finishes—with frame parts prepared off-site in parallel.',
   },
   {
     question: 'Do you handle both the building and the interiors?',

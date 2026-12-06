@@ -14,10 +14,10 @@ export function PortfolioPreview() {
         <div className="gd-reveal flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl space-y-4">
             <p className="gd-eyebrow text-[var(--gd-accent)]">
-              Selected Portfolio
+              Selected Projects &amp; Concepts
             </p>
             <h2 className="gd-h2 text-[var(--gd-ink)]">
-              Built spaces across rooftops, hospitality &amp; retreats.
+              Completed builds &amp; concept spaces across clinics, rooftops &amp; hospitality.
             </h2>
           </div>
 
@@ -54,7 +54,7 @@ export function PortfolioPreview() {
                   {project.location}
                 </p>
                 <span className="text-xs font-medium text-[var(--gd-ink-muted)]">
-                  {project.sectorLabel}
+                  {project.status} · {project.sectorLabel}
                 </span>
               </div>
 
@@ -71,8 +71,8 @@ export function PortfolioPreview() {
                 {project.summary}
               </p>
 
-              <dl className="gd-tabular mt-6 grid grid-cols-3 border-t border-[var(--gd-hairline)] pt-4 text-xs">
-                <div>
+              <dl className="gd-tabular mt-6 grid grid-cols-2 gap-y-3 border-t border-[var(--gd-hairline)] pt-4 text-xs sm:grid-cols-3 sm:gap-y-0">
+                <div className="col-span-2 sm:col-span-1 sm:pr-3">
                   <dt className="uppercase tracking-wider text-[var(--gd-ink-muted)]">
                     System
                   </dt>
@@ -80,7 +80,7 @@ export function PortfolioPreview() {
                     {project.system}
                   </dd>
                 </div>
-                <div className="border-l border-[var(--gd-hairline)] pl-3">
+                <div className="border-t border-[var(--gd-hairline)] pt-2.5 pr-3 sm:border-l sm:border-t-0 sm:pl-3 sm:pt-0">
                   <dt className="uppercase tracking-wider text-[var(--gd-ink-muted)]">
                     Area
                   </dt>
@@ -88,7 +88,7 @@ export function PortfolioPreview() {
                     {project.area}
                   </dd>
                 </div>
-                <div className="border-l border-[var(--gd-hairline)] pl-3">
+                <div className="border-l border-t border-[var(--gd-hairline)] pl-3 pt-2.5 sm:border-t-0 sm:pt-0">
                   <dt className="uppercase tracking-wider text-[var(--gd-ink-muted)]">
                     Handover
                   </dt>

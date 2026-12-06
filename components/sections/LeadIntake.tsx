@@ -1,11 +1,11 @@
-import { Check } from 'lucide-react';
+import { Check, MessageCircle, Phone } from 'lucide-react';
 import { BRAND } from '@/data/greendot';
 import { LeadIntakeForm } from './LeadIntakeForm';
 
 const INTAKE_CHECKLIST = [
   'Free site check and roof safety review within 24–48 hours',
   'Clear advice on the best build and interior setup for your budget',
-  'Full written price list and finish date before any work starts',
+  'Clear project scope and finish date before any work starts',
 ];
 
 export function LeadIntake() {
@@ -45,21 +45,50 @@ export function LeadIntake() {
               ))}
             </ul>
 
-            <div className="border-t border-[var(--gd-hairline)] pt-6">
-              <p className="gd-eyebrow text-[var(--gd-ink-muted)]">
-                Direct Engineering Desk
-              </p>
-              <p className="mt-2 text-[0.9375rem] font-medium text-[var(--gd-ink)]">
+            <div className="space-y-4 border-t border-[var(--gd-hairline)] pt-6">
+              <div>
+                <p className="gd-eyebrow text-[var(--gd-ink-muted)]">
+                  Project Desk
+                </p>
+                <p className="mt-2 text-[0.9375rem] font-medium text-[var(--gd-ink)]">
+                  <a
+                    href={BRAND.phoneHref}
+                    className="underline decoration-[var(--gd-hairline)] underline-offset-4 hover:text-[var(--gd-accent)]"
+                  >
+                    {BRAND.phoneDisplay}
+                  </a>
+                </p>
+                <p className="mt-1 text-[0.9375rem] font-medium text-[var(--gd-ink)]">
+                  <a
+                    href={`mailto:${BRAND.email}`}
+                    className="underline decoration-[var(--gd-hairline)] underline-offset-4 hover:text-[var(--gd-accent)]"
+                  >
+                    {BRAND.email}
+                  </a>
+                </p>
+                <p className="mt-1 text-sm text-[var(--gd-ink-muted)]">
+                  {BRAND.region} · South India
+                </p>
+              </div>
+
+              <div className="flex flex-wrap gap-3 pt-1">
                 <a
-                  href={`mailto:${BRAND.email}`}
-                  className="underline decoration-[var(--gd-hairline)] underline-offset-4 hover:text-[var(--gd-accent)]"
+                  href={BRAND.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="gd-interactive inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[2px] bg-[var(--gd-accent)] px-5 py-2.5 text-[0.875rem] font-semibold text-[var(--gd-ink-light)] hover:bg-[var(--gd-bg-dark)]"
                 >
-                  {BRAND.email}
+                  <MessageCircle size={16} aria-hidden="true" />
+                  <span>WhatsApp Us</span>
                 </a>
-              </p>
-              <p className="mt-1 text-sm text-[var(--gd-ink-muted)]">
-                {BRAND.region} · South India
-              </p>
+                <a
+                  href={BRAND.phoneHref}
+                  className="gd-interactive inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[2px] border border-[var(--gd-ink)] px-5 py-2.5 text-[0.875rem] font-semibold text-[var(--gd-ink)] hover:bg-[var(--gd-bg-dark)] hover:text-[var(--gd-ink-light)]"
+                >
+                  <Phone size={16} aria-hidden="true" />
+                  <span>Call Now</span>
+                </a>
+              </div>
             </div>
           </div>
 

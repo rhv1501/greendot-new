@@ -23,10 +23,24 @@ export async function POST(request: Request) {
     );
   }
 
-  // Honeypot check: return 200 silently without processing spam
-  if (parsed.data.website && parsed.data.website.trim().length > 0) {
+  // Honeypot or inhumanly fast submission (<1.5s) check: return 200 silently without processing spam
+  if (
+    (parsed.data.website && parsed.data.website.trim().length > 0) ||
+    (typeof parsed.data.formLoadedAt === 'number' &&
+      Date.now() - parsed.data.formLoadedAt < 1500)
+  ) {
     return NextResponse.json({ status: 'ok' }, { status: 200 });
   }
+
+  console.info('[lead-submission]', {
+    projectType: parsed.data.projectType,
+    location: parsed.data.location,
+    areaSqFt: parsed.data.areaSqFt,
+    budgetRange: parsed.data.budgetRange,
+    timeline: parsed.data.timeline,
+    name: parsed.data.name,
+    email: parsed.data.email,
+  });
 
   // In production, integrate CRM / email notification / database persistence here.
   return NextResponse.json(

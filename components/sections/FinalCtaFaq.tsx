@@ -1,36 +1,8 @@
-import Link from 'next/link';
 import { FAQS } from '@/data/greendot';
 
 export function FinalCtaFaq() {
   return (
     <section className="bg-[var(--gd-bg-alabaster)]">
-      {/* Final Conversion CTA Band */}
-      <div className="border-b border-[var(--gd-hairline)] bg-[var(--gd-bg-stone)] py-16 md:py-24">
-        <div className="gd-container gd-reveal flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
-          <div className="max-w-2xl space-y-4">
-            <p className="gd-eyebrow text-[var(--gd-accent)]">
-              Start Your Project
-            </p>
-            <h2 className="gd-h2 text-[var(--gd-ink)]">
-              Have a space in mind? Let&apos;s work backwards from what you want
-              to build.
-            </h2>
-            <p className="text-[1rem] leading-relaxed text-[var(--gd-ink-muted)]">
-              Tell us where your site is, what you want to build, and your rough
-              budget in Chennai or South India. We will check your site and
-              suggest the best structure and interior plan.
-            </p>
-          </div>
-
-          <Link
-            href="#enquire"
-            className="gd-interactive inline-flex min-h-[52px] shrink-0 items-center justify-center rounded-[2px] bg-[var(--gd-bg-dark)] px-8 py-4 text-[0.9375rem] font-semibold text-[var(--gd-ink-light)] hover:bg-[var(--gd-accent)]"
-          >
-            Tell us what you want to build →
-          </Link>
-        </div>
-      </div>
-
       {/* Frequently Asked Questions */}
       <div id="faq" className="gd-section">
         <div className="gd-container gd-reveal grid grid-cols-1 gap-10 lg:grid-cols-[0.65fr_1.35fr] lg:gap-16">

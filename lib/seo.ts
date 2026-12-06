@@ -11,12 +11,13 @@ export function buildRootJsonLdGraph() {
         name: BRAND.name,
         url: BRAND.domain,
         email: BRAND.email,
+        telephone: '+918148130116',
         description:
           'Customized prefabricated construction (LGSF, PUF, Hybrid) and turnkey interior fit-outs in Chennai & South India.',
         founder: {
           '@type': 'Person',
           name: BRAND.founder,
-          jobTitle: 'Founder & Principal Project Engineer',
+          jobTitle: 'Founder & Project Lead',
         },
         address: {
           '@type': 'PostalAddress',

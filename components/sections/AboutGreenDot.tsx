@@ -19,7 +19,7 @@ export function AboutGreenDot() {
             <p className="text-[1.0625rem] leading-relaxed text-[var(--gd-ink-muted)]">
               Serving Chennai and South India, GreenDot pairs smart
               prefabricated construction with complete interior finishing—giving
-              you clear pricing, a planned timeline, and zero contractor
+              you clear scope, a planned timeline, and zero contractor
               headaches.
             </p>
           </div>
@@ -36,27 +36,28 @@ export function AboutGreenDot() {
         <div className="gd-reveal mt-12 grid grid-cols-1 gap-8 border-t-2 border-[var(--gd-ink)] pt-8 md:mt-14 md:grid-cols-2 md:gap-12">
           <div className="space-y-3">
             <p className="gd-eyebrow text-[var(--gd-accent)]">
-              GREEN · Cooler, Lighter &amp; Cleaner
+              GREEN · Lighter and cleaner build
             </p>
             <h3 className="gd-h3 text-[var(--gd-ink)]">
               Smart materials with minimal site mess.
             </h3>
             <p className="text-[0.9375rem] leading-relaxed text-[var(--gd-ink-muted)]">
-              Heat-blocking walls and lightweight steel frames keep your room
-              75% lighter than brick, cooler in summer, and free of wet cement
-              waste.
+              50–100mm PUF roof and wall panels (~0.21–0.41 W/m²K) and insulated
+              LGSF cavities deliver 2–3× the thermal resistance of a 9-inch
+              brick wall—keeping your room up to 65% lighter, cutting AC energy
+              by 25–40%, and avoiding wet cement waste.
             </p>
           </div>
 
           <div className="space-y-3 border-t border-[var(--gd-hairline)] pt-6 md:border-l md:border-t-0 md:pl-12 md:pt-0">
             <p className="gd-eyebrow text-[var(--gd-accent)]">
-              DOT · Clear Plan &amp; Agreed Price
+              DOT · One point accountability
             </p>
             <h3 className="gd-h3 text-[var(--gd-ink)]">
               One team from your first idea to keys.
             </h3>
             <p className="text-[0.9375rem] leading-relaxed text-[var(--gd-ink-muted)]">
-              A written price list locked before we start, clear milestone
+              A clear project plan before we start, regular milestone
               updates, and one team responsible for the structure, wiring, and
               interiors.
             </p>

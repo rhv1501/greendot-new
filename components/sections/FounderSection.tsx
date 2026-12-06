@@ -12,14 +12,14 @@ export function FounderSection() {
             <div className="relative aspect-[4/3] w-full overflow-hidden bg-[var(--gd-bg-alabaster)] md:aspect-[4/5]">
               <Image
                 src="/images/founder-hakash.jpg"
-                alt="Hakash R, Founder & Principal Project Engineer at GreenDot Build & Interiors"
+                alt="Hakash R, Founder & Project Lead at GreenDot Build & Interiors"
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="gd-img-reveal object-cover object-top"
               />
             </div>
             <figcaption className="border-t border-[var(--gd-hairline)] pt-2.5 text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-[var(--gd-ink-muted)]">
-              HAKASH R — Founder &amp; Principal Project Engineer
+              HAKASH R — Founder &amp; Project Lead
             </figcaption>
           </figure>
 
@@ -36,10 +36,11 @@ export function FounderSection() {
               pervasive friction in traditional construction—uncoordinated
               contractors, opaque pricing, chronic delays, and continuous site
               rework. With a background in Construction &amp; Project Management,
-              over 5 years of hands-on field experience, and more than 100 site
-              supervisions spanning urban city centers and remote terrain across
-              approximately six states, GreenDot aligns LGSF, PUF panels, and
-              turnkey interior fit-outs around your exact spatial brief.
+              over 5 years of hands-on field experience, and 100+ sites
+              delivered spanning urban city centers and remote terrain across
+              approximately six states, GreenDot pairs lightweight galvanized
+              steel framing, insulated wall and roof panels, and complete
+              interior fit-outs around your exact space and budget.
             </p>
 
             <blockquote className="border-l-2 border-[var(--gd-accent)] py-1 pl-6">
@@ -53,27 +54,27 @@ export function FounderSection() {
             </blockquote>
 
             <dl className="gd-tabular grid grid-cols-3 border-t border-[var(--gd-hairline)] pt-6">
-              <div>
-                <dt className="text-xs font-semibold uppercase tracking-wider text-[var(--gd-ink-muted)]">
+              <div className="pr-2 sm:pr-4">
+                <dt className="text-[0.6875rem] font-semibold uppercase tracking-wider text-[var(--gd-ink-muted)] sm:text-xs">
                   Field Experience
                 </dt>
-                <dd className="gd-serif mt-1 text-[2rem] leading-none text-[var(--gd-ink)] md:text-[2.5rem]">
+                <dd className="gd-serif mt-1 text-[1.5rem] leading-none text-[var(--gd-ink)] sm:text-[2rem] md:text-[2.5rem]">
                   5+ Yrs
                 </dd>
               </div>
-              <div className="border-l border-[var(--gd-hairline)] pl-4 md:pl-6">
-                <dt className="text-xs font-semibold uppercase tracking-wider text-[var(--gd-ink-muted)]">
-                  Sites Supervised
+              <div className="border-l border-[var(--gd-hairline)] px-2 sm:pl-4 md:pl-6">
+                <dt className="text-[0.6875rem] font-semibold uppercase tracking-wider text-[var(--gd-ink-muted)] sm:text-xs">
+                  Sites Delivered
                 </dt>
-                <dd className="gd-serif mt-1 text-[2rem] leading-none text-[var(--gd-ink)] md:text-[2.5rem]">
+                <dd className="gd-serif mt-1 text-[1.5rem] leading-none text-[var(--gd-ink)] sm:text-[2rem] md:text-[2.5rem]">
                   100+
                 </dd>
               </div>
-              <div className="border-l border-[var(--gd-hairline)] pl-4 md:pl-6">
-                <dt className="text-xs font-semibold uppercase tracking-wider text-[var(--gd-ink-muted)]">
+              <div className="border-l border-[var(--gd-hairline)] pl-2 sm:pl-4 md:pl-6">
+                <dt className="text-[0.6875rem] font-semibold uppercase tracking-wider text-[var(--gd-ink-muted)] sm:text-xs">
                   Regional Reach
                 </dt>
-                <dd className="gd-serif mt-1 text-[2rem] leading-none text-[var(--gd-ink)] md:text-[2.5rem]">
+                <dd className="gd-serif mt-1 text-[1.5rem] leading-none text-[var(--gd-ink)] sm:text-[2rem] md:text-[2.5rem]">
                   6 States
                 </dd>
               </div>

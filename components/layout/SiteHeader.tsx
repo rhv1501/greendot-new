@@ -7,11 +7,10 @@ import { Menu, X } from 'lucide-react';
 import { BRAND } from '@/data/greendot';
 
 const NAV_LINKS = [
-  { label: 'Turnkey', href: '/#turnkey' },
-  { label: 'About', href: '/#about-greendot' },
-  { label: 'Portfolio', href: '/#projects', matchPath: '/projects' },
-  { label: 'Interiors', href: '/#interiors' },
   { label: 'Prefab', href: '/#prefab' },
+  { label: 'Interiors', href: '/#interiors' },
+  { label: 'Projects', href: '/#projects', matchPath: '/projects' },
+  { label: 'About', href: '/#about-greendot' },
 ];
 
 export function SiteHeader() {
@@ -156,7 +155,7 @@ export function SiteHeader() {
             onClick={() => setMenuOpen(false)}
             className="gd-interactive flex min-h-[48px] w-full items-center justify-center rounded-[2px] bg-[var(--gd-bg-alabaster)] px-5 py-3 text-[0.9375rem] font-semibold text-[var(--gd-ink)]"
           >
-            Tell us what you want to build →
+            Book a call →
           </Link>
           <p className="text-center text-xs text-[var(--gd-ink-light-muted)]">
             {BRAND.region} · {BRAND.email}

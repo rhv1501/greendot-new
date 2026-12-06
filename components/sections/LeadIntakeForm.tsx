@@ -1,6 +1,7 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { CheckCircle2, Lock } from 'lucide-react';
 import { leadFormSchema } from '@/lib/validation';
 import type { ProjectTypeOption } from '@/types/greendot';
@@ -45,13 +46,19 @@ export function LeadIntakeForm() {
   );
   const [location, setLocation] = useState('Chennai City');
   const [areaSqFt, setAreaSqFt] = useState('');
-  const [budgetRange, setBudgetRange] = useState('₹10 Lakhs – ₹25 Lakhs');
-  const [timeline, setTimeline] = useState('Within 1 – 2 Months');
+  const [budgetRange, setBudgetRange] = useState('');
+  const [timeline, setTimeline] = useState('');
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
+  const [consent, setConsent] = useState(false);
   const [website, setWebsite] = useState(''); // Honeypot
+  const formLoadedAtRef = useRef<number | undefined>(undefined);
+
+  useEffect(() => {
+    formLoadedAtRef.current = Date.now();
+  }, []);
 
   const [errors, setErrors] = useState<FieldErrors>({});
   const [submitError, setSubmitError] = useState<string | null>(null);
@@ -95,7 +102,9 @@ export function LeadIntakeForm() {
       phone,
       email,
       message,
+      consent,
       website,
+      formLoadedAt: formLoadedAtRef.current,
     };
 
     const parsed = leadFormSchema.safeParse(payload);
@@ -153,10 +162,14 @@ export function LeadIntakeForm() {
   const handleReset = () => {
     setSubmittedName(null);
     setAreaSqFt('');
+    setBudgetRange('');
+    setTimeline('');
     setName('');
     setPhone('');
     setEmail('');
     setMessage('');
+    setConsent(false);
+    formLoadedAtRef.current = Date.now();
     setErrors({});
     setSubmitError(null);
   };
@@ -303,6 +316,7 @@ export function LeadIntakeForm() {
             onChange={(e) => setBudgetRange(e.target.value)}
             className="gd-select"
           >
+            <option value="">Select budget range</option>
             {BUDGETS.map((b) => (
               <option key={b} value={b}>
                 {b}
@@ -326,6 +340,7 @@ export function LeadIntakeForm() {
             onChange={(e) => setTimeline(e.target.value)}
             className="gd-select"
           >
+            <option value="">Select timeline</option>
             {TIMELINES.map((t) => (
               <option key={t} value={t}>
                 {t}
@@ -484,6 +499,44 @@ export function LeadIntakeForm() {
             </p>
           )}
         </div>
+        {/* 10. Consent Checkbox */}
+        <div className="flex flex-col gap-1.5 sm:col-span-2">
+          <label className="flex cursor-pointer items-start gap-3 text-[0.875rem] leading-snug text-[var(--gd-ink-muted)]">
+            <input
+              id="gd-consent"
+              name="consent"
+              type="checkbox"
+              checked={consent}
+              aria-invalid={Boolean(errors.consent)}
+              aria-describedby={errors.consent ? 'gd-consent-err' : undefined}
+              onChange={(e) => {
+                setConsent(e.target.checked);
+                clearFieldError('consent');
+              }}
+              className="mt-0.5 h-4 w-4 shrink-0 accent-[var(--gd-accent)]"
+            />
+            <span>
+              I agree to be contacted by GreenDot Build &amp; Interiors regarding
+              my enquiry, in line with our{' '}
+              <Link
+                href="/privacy"
+                className="font-medium text-[var(--gd-accent)] underline underline-offset-4 hover:text-[var(--gd-ink)]"
+              >
+                Privacy Policy
+              </Link>
+              . <span aria-hidden="true">*</span>
+            </span>
+          </label>
+          {errors.consent && (
+            <p
+              id="gd-consent-err"
+              role="alert"
+              className="text-xs text-red-700"
+            >
+              {errors.consent}
+            </p>
+          )}
+        </div>
       </div>
 
       {submitError && (
@@ -503,7 +556,7 @@ export function LeadIntakeForm() {
         >
           {isSubmitting
             ? 'Submitting Requirement...'
-            : 'Tell Us What You Want To Build →'}
+            : 'Request a free site check →'}
         </button>
 
         <p className="flex items-center justify-center gap-2 text-center text-xs text-[var(--gd-ink-muted)]">

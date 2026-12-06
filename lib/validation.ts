@@ -28,7 +28,11 @@ export const leadFormSchema = z.object({
     .trim()
     .min(10, 'Please describe what you want to build (at least 10 characters).')
     .max(2000, 'Description is too long.'),
+  consent: z.literal(true, {
+    message: 'Please agree to be contacted regarding your enquiry.',
+  }),
   website: z.string().optional(), // Honeypot field
+  formLoadedAt: z.number().optional(), // Minimum submit time spam check
 });
 
 export type ValidatedLeadPayload = z.infer<typeof leadFormSchema>;

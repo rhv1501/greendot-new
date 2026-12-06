@@ -3,6 +3,7 @@ export type ProjectSector = 'rooftop' | 'cafes' | 'hospitality' | 'commercial';
 export interface ProjectCaseStudy {
   slug: string;
   title: string;
+  status: 'Concept Design' | 'Completed Project';
   sector: ProjectSector;
   sectorLabel: string;
   location: string;
@@ -22,6 +23,17 @@ export interface ProjectCaseStudy {
   engineeringApproach: string;
   executionHighlights: string[];
   result: string;
+  timelineDetail?: string;
+  video?: {
+    url: string;
+    title: string;
+    caption: string;
+  };
+  gallery?: Array<{
+    url: string;
+    alt: string;
+    caption: string;
+  }>;
 }
 
 export interface SpaceTypology {
@@ -83,6 +95,8 @@ export interface LeadFormPayload {
   phone: string;
   email: string;
   message: string;
+  consent: boolean;
   website?: string; // Honeypot
+  formLoadedAt?: number; // Spam timing check
 }
 

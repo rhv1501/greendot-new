@@ -5,6 +5,7 @@ import { BRAND } from '@/data/greendot';
 import { buildRootJsonLdGraph } from '@/lib/seo';
 import { SiteHeader } from '@/components/layout/SiteHeader';
 import { SiteFooter } from '@/components/layout/SiteFooter';
+import { FloatingContactBar } from '@/components/layout/FloatingContactBar';
 import { LenisScrollProvider } from '@/components/motion/LenisScrollProvider';
 
 const instrumentSerif = Instrument_Serif({
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
     template: `%s | ${BRAND.name}`,
   },
   description:
-    'Customized prefabricated construction (LGSF, PUF, Hybrid) and turnkey interior fit-outs in Chennai & South India. 75% lighter slab load, 3–4 week dry assembly, and itemized BOQ certainty.',
+    'Customized prefabricated construction (LGSF, PUF, Hybrid) and turnkey interior fit-outs in Chennai & South India. 65% lighter dead weight vs. brick & RCC, 4–8 week delivery up to 600 sq.ft (8–12 weeks for larger builds), and end-to-end execution.',
   alternates: {
     canonical: '/',
   },
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     siteName: BRAND.name,
     title: `${BRAND.name} | Prefabricated Architecture & Turnkey Interiors`,
     description:
-      'Sustainable solutions. Defined timelines. Agreed costs. End-to-end execution across Chennai & South India.',
+      'Sustainable solutions. Defined timelines. End-to-end execution across Chennai & South India.',
     images: [
       {
         url: '/images/hero-architectural.jpg',
@@ -94,6 +95,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
             {children}
           </main>
           <SiteFooter />
+          <FloatingContactBar />
         </LenisScrollProvider>
       </body>
     </html>

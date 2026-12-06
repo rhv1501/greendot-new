@@ -8,7 +8,7 @@
   --gd-ink: #141816;
   --gd-ink-muted: #5C6460;
   --gd-ink-light: #F7F5F0;
-  --gd-ink-light-muted: #9EA8A2;
+  --gd-ink-light-muted: #CBD2CE;
   --gd-accent: #1B4D3E;
   --gd-accent-soft: #3A7D66;
   --gd-hairline: #DDD8CE;
@@ -123,20 +123,20 @@
 
 /* Fluid Architectural Type Scale */
 .gd-h1 {
-  font-size: clamp(3rem, 6vw, 5.5rem);
-  line-height: 1.02;
+  font-size: clamp(2rem, 6vw, 5rem);
+  line-height: 1.05;
   letter-spacing: -0.025em;
 }
 
 .gd-h2 {
-  font-size: clamp(2.25rem, 4.2vw, 3.75rem);
-  line-height: 1.08;
+  font-size: clamp(1.75rem, 4.2vw, 3.5rem);
+  line-height: 1.1;
   letter-spacing: -0.02em;
 }
 
 .gd-h3 {
-  font-size: clamp(1.5rem, 2.2vw, 1.85rem);
-  line-height: 1.15;
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  line-height: 1.18;
   letter-spacing: -0.015em;
 }
 

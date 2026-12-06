@@ -2,18 +2,18 @@ import Link from 'next/link';
 import { BRAND } from '@/data/greendot';
 
 const FOOTER_LINKS = [
-  { label: 'About GreenDot', href: '/#about-greendot' },
-  { label: 'Selected Portfolio', href: '/projects' },
-  { label: 'Interior Fit-Outs', href: '/#interiors' },
-  { label: 'Prefab Construction', href: '/#prefab' },
-  { label: 'Start a Project', href: '/#enquire' },
+  { label: 'Prefab', href: '/#prefab' },
+  { label: 'Interiors', href: '/#interiors' },
+  { label: 'Projects', href: '/projects' },
+  { label: 'About', href: '/#about-greendot' },
+  { label: 'Enquire', href: '/#enquire' },
+  { label: 'Privacy Policy', href: '/privacy' },
 ];
 
 export function SiteFooter() {
   return (
     <footer
-      className="gd-dark-band bg-[var(--gd-bg-dark)] text-[var(--gd-ink-light)]"
-      style={{ paddingBottom: 'max(2.5rem, env(safe-area-inset-bottom))' }}
+      className="gd-dark-band bg-[var(--gd-bg-dark)] pb-24 text-[var(--gd-ink-light)] sm:pb-12"
     >
       <div className="gd-container pt-16 md:pt-20">
         <div className="grid grid-cols-1 gap-12 border-b border-[var(--gd-hairline-dark)] pb-14 md:grid-cols-[42%_28%_30%]">
@@ -58,6 +58,23 @@ export function SiteFooter() {
               <li>{BRAND.region}</li>
               <li>
                 <a
+                  href={BRAND.phoneHref}
+                  className="underline decoration-[var(--gd-hairline-dark)] underline-offset-4 transition-colors hover:text-[var(--gd-accent-soft)]"
+                >
+                  {BRAND.phoneDisplay}
+                </a>
+                {' · '}
+                <a
+                  href={BRAND.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-[var(--gd-hairline-dark)] underline-offset-4 transition-colors hover:text-[var(--gd-accent-soft)]"
+                >
+                  WhatsApp
+                </a>
+              </li>
+              <li>
+                <a
                   href={`mailto:${BRAND.email}`}
                   className="underline decoration-[var(--gd-hairline-dark)] underline-offset-4 transition-colors hover:text-[var(--gd-accent-soft)]"
                 >
@@ -65,7 +82,7 @@ export function SiteFooter() {
                 </a>
               </li>
               <li className="text-[var(--gd-ink-light-muted)]">
-                Led by {BRAND.founder} · 100+ Sites Supervised
+                Led by {BRAND.founder} · 100+ Sites Delivered
               </li>
             </ul>
           </div>

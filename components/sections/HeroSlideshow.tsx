@@ -95,7 +95,7 @@ export function HeroSlideshow() {
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(180deg, rgba(17,22,20,0.45) 0%, rgba(17,22,20,0.68) 48%, rgba(17,22,20,0.94) 100%)',
+              'linear-gradient(180deg, rgba(17,22,20,0.52) 0%, rgba(17,22,20,0.78) 46%, rgba(17,22,20,0.96) 100%)',
           }}
         />
       </div>
@@ -160,7 +160,7 @@ export function HeroSlideshow() {
                     {slide.headline}
                   </h1>
 
-                  <p className="max-w-2xl text-[0.875rem] leading-relaxed text-[var(--gd-ink-light-muted)] sm:text-[1rem] lg:text-[1.125rem]">
+                  <p className="max-w-2xl text-[0.875rem] leading-relaxed text-[#D8DFDB] sm:text-[1rem] lg:text-[1.125rem]">
                     {slide.lead}
                   </p>
 
@@ -169,7 +169,7 @@ export function HeroSlideshow() {
                       href="#enquire"
                       className="gd-interactive inline-flex min-h-[44px] items-center justify-center rounded-[2px] bg-[var(--gd-bg-alabaster)] px-5 py-2.5 text-[0.875rem] font-semibold text-[var(--gd-ink)] hover:bg-white sm:min-h-[48px] sm:px-7 sm:py-3.5 sm:text-[0.9375rem]"
                     >
-                      Tell us what you want to build →
+                      {'primaryCtaLabel' in slide ? slide.primaryCtaLabel : 'Get a free site check →'}
                     </Link>
                     <Link
                       href={slide.secondaryCta.href}
@@ -211,7 +211,7 @@ export function HeroSlideshow() {
                 <div className="gd-serif gd-tabular text-[1.25rem] leading-none text-[var(--gd-ink-light)] sm:text-[1.625rem] lg:text-[2.25rem]">
                   {metric.value}
                 </div>
-                <div className="mt-1 text-[0.6875rem] font-medium uppercase tracking-[0.08em] text-[var(--gd-ink-light-muted)] sm:text-xs">
+                <div className="mt-1 text-[0.6875rem] font-medium uppercase tracking-[0.08em] text-[#D8DFDB] sm:text-xs">
                   {metric.label}
                 </div>
               </div>

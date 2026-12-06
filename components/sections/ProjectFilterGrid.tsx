@@ -1,62 +1,17 @@
-'use client';
-
-import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import type { ProjectCaseStudy, ProjectSector } from '@/types/greendot';
-
-const FILTER_TABS: Array<{ id: 'all' | ProjectSector; label: string }> = [
-  { id: 'all', label: 'All Sectors' },
-  { id: 'rooftop', label: 'Rooftop Studios' },
-  { id: 'cafes', label: 'Cafés & Retail' },
-  { id: 'hospitality', label: 'Coastal Farmhouses' },
-  { id: 'commercial', label: 'Studio Annexes' },
-];
+import type { ProjectCaseStudy } from '@/types/greendot';
 
 export function ProjectFilterGrid({
   projects,
 }: {
   projects: ProjectCaseStudy[];
 }) {
-  const [activeSector, setActiveSector] = useState<'all' | ProjectSector>('all');
-
-  const filtered =
-    activeSector === 'all'
-      ? projects
-      : projects.filter((p) => p.sector === activeSector);
-
   return (
     <div>
-      {/* Horizontal Touch-Scrollable Filter Tabs */}
-      <div
-        role="tablist"
-        aria-label="Filter projects by sector"
-        className="gd-scroll-pills mt-8 flex gap-2 overflow-x-auto border-b border-[var(--gd-hairline)] pb-4"
-      >
-        {FILTER_TABS.map((tab) => {
-          const isActive = activeSector === tab.id;
-          return (
-            <button
-              key={tab.id}
-              type="button"
-              role="tab"
-              aria-selected={isActive}
-              onClick={() => setActiveSector(tab.id)}
-              className={`gd-interactive min-h-[44px] shrink-0 rounded-[2px] border px-4 py-2 text-[0.8125rem] font-semibold tracking-wide transition-colors ${
-                isActive
-                  ? 'border-[var(--gd-bg-dark)] bg-[var(--gd-bg-dark)] text-[var(--gd-ink-light)]'
-                  : 'border-[var(--gd-hairline)] bg-[var(--gd-bg-alabaster)] text-[var(--gd-ink-muted)] hover:border-[var(--gd-ink)] hover:text-[var(--gd-ink)]'
-              }`}
-            >
-              {tab.label}
-            </button>
-          );
-        })}
-      </div>
-
       {/* 2x2 Project Grid */}
-      <div className="mt-10 grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2">
-        {filtered.map((project) => (
+      <div className="mt-10 grid grid-cols-1 gap-x-8 gap-y-12 border-t border-[var(--gd-hairline)] pt-10 md:grid-cols-2">
+        {projects.map((project) => (
           <article
             key={project.slug}
             className="gd-card-hover group flex flex-col border-b border-[var(--gd-hairline)] pb-8"
@@ -79,7 +34,7 @@ export function ProjectFilterGrid({
                 {project.location}
               </p>
               <span className="text-xs font-medium text-[var(--gd-ink-muted)]">
-                {project.sectorLabel}
+                {project.status} · {project.sectorLabel}
               </span>
             </div>
 
@@ -97,8 +52,8 @@ export function ProjectFilterGrid({
             </p>
 
             {/* 3-Column 1px Spec Footer */}
-            <dl className="gd-tabular mt-6 grid grid-cols-3 border-t border-[var(--gd-hairline)] pt-4 text-xs">
-              <div>
+            <dl className="gd-tabular mt-6 grid grid-cols-2 gap-y-3 border-t border-[var(--gd-hairline)] pt-4 text-xs sm:grid-cols-3 sm:gap-y-0">
+              <div className="col-span-2 sm:col-span-1 sm:pr-3">
                 <dt className="uppercase tracking-wider text-[var(--gd-ink-muted)]">
                   System
                 </dt>
@@ -106,7 +61,7 @@ export function ProjectFilterGrid({
                   {project.system}
                 </dd>
               </div>
-              <div className="border-l border-[var(--gd-hairline)] pl-3">
+              <div className="border-t border-[var(--gd-hairline)] pt-2.5 pr-3 sm:border-l sm:border-t-0 sm:pl-3 sm:pt-0">
                 <dt className="uppercase tracking-wider text-[var(--gd-ink-muted)]">
                   Area
                 </dt>
@@ -114,7 +69,7 @@ export function ProjectFilterGrid({
                   {project.area}
                 </dd>
               </div>
-              <div className="border-l border-[var(--gd-hairline)] pl-3">
+              <div className="border-l border-t border-[var(--gd-hairline)] pl-3 pt-2.5 sm:border-t-0 sm:pt-0">
                 <dt className="uppercase tracking-wider text-[var(--gd-ink-muted)]">
                   Handover
                 </dt>

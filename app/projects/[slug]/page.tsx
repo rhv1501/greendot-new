@@ -98,17 +98,22 @@ export default async function ProjectMonographPage({
 
           <div className="max-w-4xl space-y-4">
             <p className="gd-eyebrow text-[var(--gd-accent)]">
-              {project.sectorLabel} · {project.location}
+              {project.status} · {project.sectorLabel} · {project.location}
             </p>
             <h1 className="gd-h1 text-[var(--gd-ink)]">{project.title}</h1>
             <p className="max-w-2xl text-[1.0625rem] leading-relaxed text-[var(--gd-ink-muted)]">
               {project.summary}
             </p>
+            {project.timelineDetail && (
+              <p className="text-xs font-medium uppercase tracking-[0.08em] text-[var(--gd-ink-muted)]">
+                {project.timelineDetail}
+              </p>
+            )}
           </div>
 
           {/* 4-Column Specification Strip */}
           <dl className="gd-tabular mt-10 grid grid-cols-2 border-y border-[var(--gd-hairline)] py-5 md:grid-cols-4">
-            <div className="py-2">
+            <div className="py-2 pr-3">
               <dt className="text-xs font-semibold uppercase tracking-wider text-[var(--gd-ink-muted)]">
                 System Employed
               </dt>
@@ -124,7 +129,7 @@ export default async function ProjectMonographPage({
                 {project.area}
               </dd>
             </div>
-            <div className="border-t border-[var(--gd-hairline)] py-2 pt-4 md:border-l md:border-t-0 md:pl-6 md:pt-2">
+            <div className="border-t border-[var(--gd-hairline)] py-2 pr-3 pt-4 md:border-l md:border-t-0 md:pl-6 md:pt-2">
               <dt className="text-xs font-semibold uppercase tracking-wider text-[var(--gd-ink-muted)]">
                 Turnkey Handover
               </dt>
@@ -244,6 +249,71 @@ export default async function ProjectMonographPage({
           </div>
         </div>
       </section>
+
+      {/* Process Video & Site Gallery (when available) */}
+      {(project.video || (project.gallery && project.gallery.length > 0)) && (
+        <section className="border-b border-[var(--gd-hairline)] bg-[var(--gd-bg-stone)] py-16 md:py-24">
+          <div className="gd-container space-y-14">
+            {project.video && (
+              <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
+                <div className="space-y-3">
+                  <p className="gd-eyebrow text-[var(--gd-accent)]">
+                    Execution Process Reel
+                  </p>
+                  <h2 className="gd-h2 text-[var(--gd-ink)]">
+                    {project.video.title}
+                  </h2>
+                  <p className="text-[0.9375rem] leading-relaxed text-[var(--gd-ink-muted)]">
+                    {project.video.caption}
+                  </p>
+                </div>
+
+                <div className="overflow-hidden rounded-[2px] border border-[var(--gd-hairline)] bg-[var(--gd-bg-dark)]">
+                  <video
+                    src={project.video.url}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    className="aspect-video w-full object-contain"
+                  />
+                </div>
+              </div>
+            )}
+
+            {project.gallery && project.gallery.length > 0 && (
+              <div className="space-y-6 border-t border-[var(--gd-hairline)] pt-12">
+                <div className="space-y-2">
+                  <p className="gd-eyebrow text-[var(--gd-accent)]">
+                    Site &amp; Execution Gallery
+                  </p>
+                  <h2 className="gd-h2 text-[var(--gd-ink)]">
+                    Planning, framing &amp; finished details
+                  </h2>
+                </div>
+
+                <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+                  {project.gallery.map((item) => (
+                    <figure key={item.url} className="space-y-2.5">
+                      <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2px] border border-[var(--gd-hairline)] bg-[var(--gd-bg-alabaster)]">
+                        <Image
+                          src={item.url}
+                          alt={item.alt}
+                          fill
+                          sizes="(max-width: 768px) 100vw, 50vw"
+                          className="object-cover"
+                        />
+                      </div>
+                      <figcaption className="text-xs font-medium text-[var(--gd-ink-muted)]">
+                        {item.caption}
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
     </>
   );
 }

@@ -5,9 +5,9 @@ import { buildBreadcrumbJsonLd } from '@/lib/seo';
 import { ProjectFilterGrid } from '@/components/sections/ProjectFilterGrid';
 
 export const metadata: Metadata = {
-  title: 'Prefab Construction Case Studies & Projects | Chennai',
+  title: 'Prefab Construction Concept Designs & Projects | Chennai',
   description:
-    'Explore verified architectural case studies of prefabricated construction (LGSF, PUF, Hybrid) and commercial interior fit-outs in Chennai & South India.',
+    'Explore architectural concept designs of prefabricated construction (LGSF, PUF, Hybrid) and commercial interior fit-outs in Chennai & South India.',
   alternates: {
     canonical: '/projects',
   },
@@ -44,7 +44,7 @@ export default function ProjectsArchivePage() {
 
           <div className="max-w-3xl space-y-4">
             <p className="gd-eyebrow text-[var(--gd-accent)]">
-              Verified Case Studies
+              Completed Projects &amp; Concept Designs
             </p>
             <h1 className="gd-h1 text-[var(--gd-ink)]">
               Architectural Projects &amp; Prefab Shells
@@ -76,7 +76,7 @@ export default function ProjectsArchivePage() {
             href="/#enquire"
             className="gd-interactive inline-flex min-h-[48px] shrink-0 items-center justify-center rounded-[2px] bg-[var(--gd-bg-dark)] px-7 py-3.5 text-[0.9375rem] font-semibold text-[var(--gd-ink-light)] hover:bg-[var(--gd-accent)]"
           >
-            Tell Us What You Want To Build →
+            Book a site visit →
           </Link>
         </div>
       </section>

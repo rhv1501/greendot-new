@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { CheckCircle2, Lock } from 'lucide-react';
+import { CheckCircle2, Loader2, Lock, MessageCircle, Phone } from 'lucide-react';
+import { BRAND } from '@/data/greendot';
 import { leadFormSchema } from '@/lib/validation';
 import type { ProjectTypeOption } from '@/types/greendot';
 
@@ -181,26 +182,50 @@ export function LeadIntakeForm() {
         aria-live="polite"
         className="rounded-[2px] border border-[var(--gd-hairline)] bg-white p-8 md:p-10"
       >
-        <div className="flex items-start gap-4">
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
           <CheckCircle2
-            size={28}
+            size={32}
             aria-hidden="true"
-            className="mt-0.5 shrink-0 text-[var(--gd-accent)]"
+            className="shrink-0 text-[var(--gd-accent)]"
           />
-          <div className="space-y-3">
-            <h3 className="gd-h3 text-[var(--gd-ink)]">Requirement Received</h3>
-            <p className="text-[0.9375rem] leading-relaxed text-[var(--gd-ink-muted)]">
-              Thank you, <strong className="text-[var(--gd-ink)]">{submittedName}</strong>.
-              Our engineering team will review your requirement for{' '}
-              <strong className="text-[var(--gd-ink)]">{projectType}</strong> in{' '}
-              {location} and reach out to schedule a site feasibility
-              assessment.
-            </p>
-            <div className="pt-3">
+          <div className="space-y-4">
+            <div className="space-y-2">
+              <p className="gd-eyebrow text-[var(--gd-accent)]">
+                Thank You · Enquiry Received
+              </p>
+              <h3 className="gd-h3 text-[var(--gd-ink)]">
+                We&apos;ve received your requirement, {submittedName}.
+              </h3>
+              <p className="text-[0.9375rem] leading-relaxed text-[var(--gd-ink-muted)]">
+                Our team will review your{' '}
+                <strong className="text-[var(--gd-ink)]">{projectType}</strong>{' '}
+                enquiry for{' '}
+                <strong className="text-[var(--gd-ink)]">{location}</strong> and
+                get back to you within 24 hours to schedule a free site check.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-3 border-t border-[var(--gd-hairline)] pt-4">
+              <a
+                href={BRAND.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="gd-interactive inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[2px] bg-[var(--gd-accent)] px-5 py-2.5 text-[0.875rem] font-semibold text-[var(--gd-ink-light)] hover:bg-[var(--gd-bg-dark)]"
+              >
+                <MessageCircle size={16} aria-hidden="true" />
+                <span>Chat on WhatsApp</span>
+              </a>
+              <a
+                href={BRAND.phoneHref}
+                className="gd-interactive inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[2px] border border-[var(--gd-ink)] px-5 py-2.5 text-[0.875rem] font-semibold text-[var(--gd-ink)] hover:bg-[var(--gd-bg-dark)] hover:text-[var(--gd-ink-light)]"
+              >
+                <Phone size={16} aria-hidden="true" />
+                <span>Call {BRAND.phoneDisplay}</span>
+              </a>
               <button
                 type="button"
                 onClick={handleReset}
-                className="gd-interactive inline-flex min-h-[44px] items-center justify-center rounded-[2px] border border-[var(--gd-ink)] px-5 py-2.5 text-[0.875rem] font-semibold text-[var(--gd-ink)] hover:bg-[var(--gd-bg-dark)] hover:text-[var(--gd-ink-light)]"
+                className="gd-interactive inline-flex min-h-[44px] items-center justify-center rounded-[2px] px-4 py-2.5 text-[0.875rem] font-medium text-[var(--gd-ink-muted)] underline underline-offset-4 hover:text-[var(--gd-ink)]"
               >
                 Submit Another Requirement
               </button>
@@ -552,11 +577,17 @@ export function LeadIntakeForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="gd-interactive flex min-h-[50px] w-full items-center justify-center rounded-[2px] bg-[var(--gd-bg-dark)] px-6 py-3.5 text-[0.9375rem] font-semibold text-[var(--gd-ink-light)] hover:bg-[var(--gd-accent)] disabled:opacity-60"
+          aria-busy={isSubmitting}
+          className="gd-interactive flex min-h-[50px] w-full items-center justify-center gap-2.5 rounded-[2px] bg-[var(--gd-bg-dark)] px-6 py-3.5 text-[0.9375rem] font-semibold text-[var(--gd-ink-light)] hover:bg-[var(--gd-accent)] disabled:cursor-not-allowed disabled:opacity-75"
         >
-          {isSubmitting
-            ? 'Submitting Requirement...'
-            : 'Request a free site check →'}
+          {isSubmitting ? (
+            <>
+              <Loader2 size={18} aria-hidden="true" className="animate-spin" />
+              <span>Sending your enquiry...</span>
+            </>
+          ) : (
+            <span>Request a free site check →</span>
+          )}
         </button>
 
         <p className="flex items-center justify-center gap-2 text-center text-xs text-[var(--gd-ink-muted)]">

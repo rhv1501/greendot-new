@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { BRAND } from '@/data/greendot';
 
@@ -19,6 +20,13 @@ export function SiteFooter() {
         <div className="grid grid-cols-1 gap-12 border-b border-[var(--gd-hairline-dark)] pb-14 md:grid-cols-[42%_28%_30%]">
           <div className="space-y-4">
             <div className="flex items-center gap-3">
+              <Image
+                src="/logo.webp"
+                alt={`${BRAND.name} logo`}
+                width={48}
+                height={31}
+                className="h-8 w-auto shrink-0 object-contain"
+              />
               <span className="gd-serif text-[1.75rem] leading-none">
                 {BRAND.shortName}
               </span>

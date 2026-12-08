@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
@@ -46,6 +47,14 @@ export function SiteHeader() {
             href="/"
             className="flex items-center gap-3 text-[var(--gd-ink)] no-underline"
           >
+            <Image
+              src="/logo.webp"
+              alt={`${BRAND.name} logo`}
+              width={48}
+              height={31}
+              className="h-8 w-auto shrink-0 object-contain"
+              priority
+            />
             <span className="gd-serif text-[1.5rem] leading-none tracking-tight">
               {BRAND.shortName}
             </span>
@@ -116,9 +125,16 @@ export function SiteHeader() {
           <Link
             href="/"
             onClick={() => setMenuOpen(false)}
-            className="gd-serif text-[1.5rem] text-[var(--gd-ink-light)]"
+            className="flex items-center gap-2.5 gd-serif text-[1.5rem] text-[var(--gd-ink-light)]"
           >
-            {BRAND.shortName}
+            <Image
+              src="/logo.webp"
+              alt={`${BRAND.name} logo`}
+              width={40}
+              height={26}
+              className="h-7 w-auto object-contain"
+            />
+            <span>{BRAND.shortName}</span>
           </Link>
           <button
             type="button"

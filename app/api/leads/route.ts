@@ -32,17 +32,61 @@ export async function POST(request: Request) {
     return NextResponse.json({ status: 'ok' }, { status: 200 });
   }
 
-  console.info('[lead-submission]', {
+  const leadRecord = {
+    timestamp: new Date().toISOString(),
     projectType: parsed.data.projectType,
     location: parsed.data.location,
-    areaSqFt: parsed.data.areaSqFt,
-    budgetRange: parsed.data.budgetRange,
-    timeline: parsed.data.timeline,
+    areaSqFt: parsed.data.areaSqFt ?? '',
+    budgetRange: parsed.data.budgetRange ?? '',
+    timeline: parsed.data.timeline ?? '',
     name: parsed.data.name,
+    phone: parsed.data.phone,
     email: parsed.data.email,
-  });
+    message: parsed.data.message,
+    source: 'greendotbuild.com',
+  };
 
-  // In production, integrate CRM / email notification / database persistence here.
+  const webhookUrl = process.env.GOOGLE_SHEETS_WEBHOOK_URL;
+  if (webhookUrl) {
+    try {
+      const sheetRes = await fetch(webhookUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(leadRecord),
+        redirect: 'follow',
+      });
+
+      if (!sheetRes.ok) {
+        console.error(
+          '[lead-submission] Google Sheets webhook error:',
+          sheetRes.status,
+          await sheetRes.text().catch(() => '')
+        );
+        return NextResponse.json(
+          {
+            error:
+              'We could not save your enquiry right now. Please try again or reach us on WhatsApp.',
+          },
+          { status: 502 }
+        );
+      }
+    } catch (err) {
+      console.error('[lead-submission] Google Sheets fetch failed:', err);
+      return NextResponse.json(
+        {
+          error:
+            'Network error while saving your enquiry. Please try again or reach us on WhatsApp.',
+        },
+        { status: 502 }
+      );
+    }
+  } else {
+    console.warn(
+      '[lead-submission] GOOGLE_SHEETS_WEBHOOK_URL is not set. Logging lead locally:',
+      leadRecord
+    );
+  }
+
   return NextResponse.json(
     {
       status: 'received',

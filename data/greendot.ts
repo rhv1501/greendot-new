@@ -626,6 +626,92 @@ export const PROJECTS: ProjectCaseStudy[] = [
     ],
   },
   {
+    slug: 'access-cafe-mylapore',
+    title: 'Access Cafe',
+    status: 'Completed Project',
+    sector: 'cafes',
+    sectorLabel: 'Cafés & Retail',
+    location: 'RK Salai, Mylapore, Chennai',
+    summary:
+      'A 1,100 sq.ft, 30-seat rooftop café on the 5th floor of a busy RK Salai office building, built within the slab’s strict load limit and delivered in 90 days.',
+    system: 'LGSF + Turnkey Interiors',
+    area: '1,100 Sq.Ft',
+    handover: '90 Days',
+    timelineStatus: 'Completed within the 90-day timeline (Handed over September 2024)',
+    timelineDetail:
+      'Area 1,100 sq.ft · Location 5th-floor terrace, RK Salai, Mylapore · Scope LGSF structure with turnkey interiors · Slab Post-tensioned (PT) · Seating 30 · Duration 90 days · Handed over September 2024',
+    image: {
+      url: '/images/projects/access-cafe-mylapore/cover.jpg',
+      alt: 'Finished 30-seat Access Cafe rooftop interior on the 5th floor along RK Salai, Mylapore, Chennai',
+      caption:
+        'Completed 1,100 sq.ft, 30-seat air-conditioned rooftop café overlooking RK Salai.',
+    },
+    problem:
+      'The client wanted a café on the 5th-floor terrace of a working commercial building. Conventional construction was not possible. The slab is post-tensioned (PT), reinforced with high-tension steel, and the load on it could not exceed the limit advised by the structural team that built the building. Two further rules applied: the lifts inside the premises could not be used, and no material could be moved after 8 am, during office hours.',
+    siteCondition:
+      '5th-floor terrace on a PT slab with a fixed load limit, in a high-traffic area, above working offices.',
+    clientRequirement:
+      'A finished, air-conditioned café with seating for 30 people from the offices in the building and a counter top for the coffee machine, built with no inconvenience to the offices during business hours.',
+    engineeringApproach:
+      'The client awarded the project to GreenDot after a careful review of the building’s load-bearing capacity. We planned the LGSF structure, the interiors, and every material to stay within the limit advised by the building’s structural team, and the design was reviewed against that limit. A custom-built external crane carried heavy materials straight to the terrace, so the lifts inside the premises were never used. A 50 mm PUF roof was used to reduce heat on the open terrace.',
+    executionHighlights: [
+      'LGSF structure, with the structure, interiors, and every material planned to stay within the PT slab’s advised load limit',
+      'Design reviewed against the limit advised by the building’s structural team',
+      'Custom-built external crane lifting heavy materials to the terrace, with no use of the lifts inside the premises',
+      'No material movement after 8 am, so office hours were not disturbed',
+      '50 mm PUF roof to reduce heat on an open terrace',
+      '30-seat, air-conditioned café with a counter top for the coffee machine',
+      'Safety measures maintained throughout the project',
+      'Turnkey interiors: flooring, electrical, plumbing, AC, painting, and custom seating',
+    ],
+    result:
+      'A finished, air-conditioned 30-seat café on the building’s 5th-floor terrace, handed over in September 2024 within the 90-day timeline, with no inconvenience to the offices below.',
+    video: {
+      url: '/images/projects/access-cafe-mylapore/walkthrough.mp4',
+      title: 'Access Cafe — 5th-Floor Rooftop Walkthrough',
+      caption:
+        '30-seat air-conditioned rooftop café engineered for a post-tensioned slab on RK Salai, Mylapore.',
+    },
+    gallery: [
+      {
+        url: '/images/projects/access-cafe-mylapore/night-steel-staging.jpg',
+        alt: 'LGSF steel trusses staged on the 5th-floor terrace before 8 am',
+        caption:
+          'Pre-fabricated LGSF trusses staged on the 5th-floor PT slab during early-morning hours.',
+      },
+      {
+        url: '/images/projects/access-cafe-mylapore/lgsf-erection.jpg',
+        alt: 'Lightweight LGSF wall frames going up on the 5th-floor terrace',
+        caption:
+          'Galvanized LGSF wall frames erected to stay strictly within the PT slab load limit.',
+      },
+      {
+        url: '/images/projects/access-cafe-mylapore/lgsf-wall-truss.jpg',
+        alt: 'LGSF wall framing and roof truss assembly with concealed wiring',
+        caption:
+          'LGSF wall and roof truss grid with electrical conduits routed inside.',
+      },
+      {
+        url: '/images/projects/access-cafe-mylapore/insulation-mr-boards.jpg',
+        alt: 'Rockwool insulation and moisture-resistant boards installed inside the LGSF frame',
+        caption:
+          'Rockwool thermal/acoustic insulation and moisture-resistant boards installed within the frame.',
+      },
+      {
+        url: '/images/projects/access-cafe-mylapore/flooring-ceiling.jpg',
+        alt: 'Tile flooring and recessed grid ceiling installation',
+        caption:
+          'Large-format tile flooring and central grid ceiling taking shape.',
+      },
+      {
+        url: '/images/projects/access-cafe-mylapore/finished-seating.jpg',
+        alt: 'Completed 30-seat Access Cafe with cane-back chairs and RK Salai views',
+        caption:
+          'Completed 30-seat air-conditioned café with city views along RK Salai.',
+      },
+    ],
+  },
+  {
     slug: 'urban-rooftop-studio-anna-nagar',
     title: 'Urban Rooftop Studio & Workspace',
     status: 'Concept Design',

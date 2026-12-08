@@ -541,6 +541,91 @@ export const PROJECTS: ProjectCaseStudy[] = [
     ],
   },
   {
+    slug: 'ags-cafe-tnagar',
+    title: 'AGS Cafe',
+    status: 'Completed Project',
+    sector: 'cafes',
+    sectorLabel: 'Cafés & Retail',
+    location: 'Multiplex, T. Nagar, Chennai',
+    summary:
+      'A 900 sq.ft, 20-seat rooftop café on the 9th floor of a working multiplex, built around the theatre’s business hours and delivered in 75 days.',
+    system: 'LGSF + Turnkey Interiors',
+    area: '900 Sq.Ft',
+    handover: '75 Days',
+    timelineStatus: 'Completed within the 75-day timeline',
+    timelineDetail:
+      'Area 900 sq.ft · Location 9th-floor terrace · Scope LGSF structure with turnkey interiors · Work window 2 am–11 am · Lifting Custom external crane, 500 kg capacity · Duration 75 days · Seating 20',
+    image: {
+      url: '/images/projects/ags-cafe-tnagar/cover.jpg',
+      alt: 'Finished 20-seat AGS Cafe rooftop interior on the 9th floor of a multiplex in T. Nagar, Chennai',
+      caption:
+        'Completed 900 sq.ft, 20-seat air-conditioned rooftop café on the 9th-floor multiplex terrace.',
+    },
+    problem:
+      'The client wanted a café on the terrace of a busy multiplex. Conventional construction was not practical at this height, and the work carried significant safety risks. The cinema’s screens and public movement also could not be inconvenienced during business hours.',
+    siteCondition:
+      'Open terrace on the 9th floor of an operating multiplex. No material could be moved through the theatre, and work was allowed only between 2 am and 11 am.',
+    clientRequirement:
+      'A finished, air-conditioned café with seating for 20 and a counter top for the coffee machine, built with no inconvenience to the theatre during business hours.',
+    engineeringApproach:
+      'GreenDot proposed a Light Gauge Steel Frame (LGSF) structure with turnkey interiors. To keep night work short and quiet, most cutting and fabrication was done in the factory, leaving only minimal work on site. A custom-built external crane, with a 500 kg lifting capacity, a purpose-made load-handling frame, and a counterweight, reached about 28 m in height and carried the materials straight to the terrace, so nothing moved through the theatre. A 50 mm PUF roof was used to reduce heat on the open terrace.',
+    executionHighlights: [
+      'LGSF structure, factory-cut and fabricated before reaching the site, with minimal on-site work',
+      'Custom-built external crane (500 kg capacity, counterweighted load-handling frame, about 28 m high) lifting all materials to the 9th floor, with no movement through the theatre',
+      'All work planned within the 2 am–11 am window',
+      'Safety measures in place throughout: edge protection, harnesses, planned lifting arrangements, and night-time lighting',
+      '50 mm PUF roof to reduce heat on an open terrace',
+      'Tile flooring, end-to-end electrical, plumbing and AC works, and complete painting',
+      '20-seat café with air conditioning and a counter top for the coffee machine',
+    ],
+    result:
+      'A fully finished, air-conditioned 20-seat café on the multiplex’s 9th-floor terrace, handed over as the client envisioned and within the 75-day timeline.',
+    video: {
+      url: '/images/projects/ags-cafe-tnagar/walkthrough.mp4',
+      title: 'AGS Cafe — 9th-Floor Rooftop Walkthrough',
+      caption:
+        'Finished 20-seat air-conditioned rooftop café built on the 9th floor of a working multiplex in T. Nagar.',
+    },
+    gallery: [
+      {
+        url: '/images/projects/ags-cafe-tnagar/bare-terrace.jpg',
+        alt: 'Bare 9th-floor multiplex terrace before construction',
+        caption:
+          'Existing 9th-floor terrace prior to LGSF frame erection.',
+      },
+      {
+        url: '/images/projects/ags-cafe-tnagar/crane-hoist.jpg',
+        alt: 'Custom 500 kg external crane lifting LGSF steel 28 m to the 9th-floor terrace',
+        caption:
+          'Custom 500 kg external crane hoisting LGSF members ~28 m directly to the 9th floor without entering the theatre.',
+      },
+      {
+        url: '/images/projects/ags-cafe-tnagar/lgsf-frame.jpg',
+        alt: 'Factory-fabricated LGSF steel framing erected on the 9th-floor terrace',
+        caption:
+          'Factory-fabricated LGSF structural frame erected on the 9th-floor terrace.',
+      },
+      {
+        url: '/images/projects/ags-cafe-tnagar/night-work.jpg',
+        alt: 'Night-shift assembly within the 2 am to 11 am window',
+        caption:
+          'Controlled off-hours execution within the 2 am–11 am work window.',
+      },
+      {
+        url: '/images/projects/ags-cafe-tnagar/cafe-counter.jpg',
+        alt: 'Finished café interior with coffee machine counter and seating',
+        caption:
+          'Finished café interior with coffee machine counter, lighting, and seating.',
+      },
+      {
+        url: '/images/projects/ags-cafe-tnagar/cafe-seating.jpg',
+        alt: '20-seat air-conditioned rooftop café interior in T. Nagar',
+        caption:
+          '20-seat air-conditioned dining layout ready for multiplex guests.',
+      },
+    ],
+  },
+  {
     slug: 'urban-rooftop-studio-anna-nagar',
     title: 'Urban Rooftop Studio & Workspace',
     status: 'Concept Design',

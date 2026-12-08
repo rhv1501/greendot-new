@@ -14,10 +14,10 @@ export function PortfolioPreview() {
         <div className="gd-reveal flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl space-y-4">
             <p className="gd-eyebrow text-[var(--gd-accent)]">
-              Selected Projects &amp; Concepts
+              Selected Portfolio
             </p>
             <h2 className="gd-h2 text-[var(--gd-ink)]">
-              Completed builds &amp; concept spaces across clinics, rooftops &amp; hospitality.
+              Completed builds across clinics, homes &amp; rooftop spaces.
             </h2>
           </div>
 

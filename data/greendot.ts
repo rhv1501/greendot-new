@@ -378,6 +378,169 @@ export const PROJECTS: ProjectCaseStudy[] = [
     ],
   },
   {
+    slug: '1bhk-house-extension-mylapore',
+    title: '1BHK House Extension',
+    status: 'Completed Project',
+    sector: 'rooftop',
+    sectorLabel: 'House Extensions',
+    location: 'Mylapore, Chennai',
+    summary:
+      'A bare 600 sq.ft first-floor slab on an independent house in Mylapore, turned into a complete 1BHK with two balconies in 35 days, with minimal disturbance to the residents.',
+    system: 'LGSF + Turnkey Interiors',
+    area: '600 Sq.Ft',
+    handover: '35 Days',
+    timelineStatus: 'Completed in 35 days (November–December 2024)',
+    timelineDetail:
+      'Area 600 sq.ft · Floor First floor, independent house · Layout 1BHK with kitchen, dining area and two balconies · Scope LGSF structure with turnkey interiors · Duration 35 days · Period November–December 2024',
+    image: {
+      url: '/images/projects/mylapore-extension/cover.jpg',
+      alt: '1BHK LGSF house extension on the first floor of an independent house in Mylapore, Chennai',
+      caption:
+        'Completed 600 sq.ft first-floor 1BHK extension with warm exterior lighting and road-facing balcony.',
+    },
+    problem:
+      'The client had an open, unusable slab on the first floor of their house. They wanted a complete home extension on it, but the house below stayed occupied during the work, so the build had to cause as little disturbance as possible.',
+    siteCondition:
+      'Bare, open 600 sq.ft slab on the first floor of an occupied independent house.',
+    clientRequirement:
+      'A 1BHK with a kitchen and dining area, a balcony facing the road, and a private balcony reached from the 1BHK and overlooking the house’s lawn, delivered quickly and with minimal disturbance to the residents.',
+    engineeringApproach:
+      'GreenDot built a lightweight LGSF structure on the existing first-floor slab and finished it with complete turnkey interiors—pre-fabricating frame sections off-site and scheduling assembly cleanly so the family downstairs could carry on with daily life.',
+    executionHighlights: [
+      'LGSF structure built on the existing first-floor slab',
+      '1BHK with a bedroom, kitchen, and dining area',
+      'A road-facing balcony, and a private balcony reached from the 1BHK that overlooks the lawn',
+      'Turnkey interiors: flooring, electrical, plumbing, AC, painting, kitchen units, and wardrobes',
+      'Built with minimal disturbance to the residents living in the house',
+      'Handed over in 35 days',
+    ],
+    result:
+      'A bare, unusable slab converted into a complete 600 sq.ft 1BHK with two balconies, handed over as the client envisioned in 35 days.',
+    video: {
+      url: '/images/projects/mylapore-extension/walkthrough.mp4',
+      title: 'Mylapore 1BHK Extension — Site Walkthrough',
+      caption:
+        'From bare first-floor slab and LGSF frame assembly to a finished 600 sq.ft 1BHK home extension.',
+    },
+    gallery: [
+      {
+        url: '/images/projects/mylapore-extension/slab-assembly.jpg',
+        alt: 'Bare first-floor slab with LGSF steel framing assembly in Mylapore',
+        caption:
+          'Bare 600 sq.ft first-floor slab with pre-engineered LGSF steel sections staged for assembly.',
+      },
+      {
+        url: '/images/projects/mylapore-extension/lgsf-frame.jpg',
+        alt: 'LGSF structural frame erected on the first-floor slab',
+        caption:
+          'Galvanized LGSF structural wall framing erected on the existing slab.',
+      },
+      {
+        url: '/images/projects/mylapore-extension/facade-boards.jpg',
+        alt: 'Exterior cement-board cladding and window opening installation',
+        caption:
+          'Exterior fibre-cement cladding and window openings taking shape.',
+      },
+      {
+        url: '/images/projects/mylapore-extension/windows-interiors.jpg',
+        alt: 'Window framing overlooking the private lawn',
+        caption:
+          'Window installation overlooking the house’s private lawn and greenery.',
+      },
+      {
+        url: '/images/projects/mylapore-extension/tile-flooring.jpg',
+        alt: 'Interior checkered tile flooring installation',
+        caption:
+          'Interior tile flooring and finishing work inside the 1BHK extension.',
+      },
+      {
+        url: '/images/projects/mylapore-extension/finished-day.jpg',
+        alt: 'Completed 1BHK house extension exterior in daylight',
+        caption:
+          'Completed 600 sq.ft 1BHK extension with road-facing balcony in Mylapore.',
+      },
+    ],
+  },
+  {
+    slug: 'highrise-gym-tnagar',
+    title: 'Highrise Gym',
+    status: 'Completed Project',
+    sector: 'commercial',
+    sectorLabel: 'Rooftop Commercial',
+    location: 'T. Nagar, Chennai',
+    summary:
+      'A complete 1,800 sq.ft terrace in T. Nagar, converted into a private gym with open CrossFit and strength training areas in 90 days.',
+    system: 'LGSF + Turnkey Interiors',
+    area: '1,800 Sq.Ft',
+    handover: '90 Days',
+    timelineStatus: 'Completed within the 90-day timeline (Started May 2025)',
+    timelineDetail:
+      'Area 1,800 sq.ft (complete terrace) · Location T. Nagar, Chennai · Setback 5 ft · Layout Open CrossFit & strength training floor, washroom · Scope LGSF structure with high-top tent & turnkey interiors · Started May 2025 · Duration 90 days',
+    image: {
+      url: '/images/projects/highrise-gym-tnagar/cover.jpg',
+      alt: 'Highrise Gym rooftop LGSF and high-top tensile structure with artificial turf floor in T. Nagar, Chennai',
+      caption:
+        'Completed 1,800 sq.ft rooftop private gym with high-top PVC-coated tent, turf training floor, and city views.',
+    },
+    problem:
+      'The client wanted to turn an open terrace into a full gym with its own private space. The building left only a 5 ft setback around the terrace, and access for moving materials was tight, which made conventional construction impractical.',
+    siteCondition:
+      'Complete open terrace of 1,800 sq.ft with a 5 ft setback and tight access for material movement.',
+    clientRequirement:
+      'A fully functional, private gym on the whole terrace, with an open floor for CrossFit and strength training, finished and ready within 90 days.',
+    engineeringApproach:
+      'GreenDot built an LGSF structure covered by a high-top tent made of heavy-duty PVC-coated fabric, giving the gym weather protection, heat reduction, and privacy on an open terrace. A custom-built external crane carried heavy materials straight to the terrace so the 5 ft setback and tight access did not slow the work.',
+    executionHighlights: [
+      'LGSF structure covering the complete 1,800 sq.ft terrace',
+      'High-top tent in heavy-duty PVC-coated fabric for weather protection, heat reduction, and privacy',
+      'Custom-built external crane lifting heavy materials straight to the terrace despite the 5 ft setback',
+      'Open floor planned for CrossFit and strength training',
+      'Insulated flooring with an artificial turf mat across the open training area for impact and noise reduction',
+      'Washroom with tiled floor, tiled walls, and custom double-vanity unit',
+      'End-to-end electrical, plumbing, AC works, complete painting, and final finishing',
+    ],
+    result:
+      'A fully functional, air-conditioned private gym on the complete terrace, handed over as the client envisioned and within the 90-day timeline.',
+    gallery: [
+      {
+        url: '/images/projects/highrise-gym-tnagar/bare-terrace.jpg',
+        alt: 'Bare 1,800 sq.ft open terrace in T. Nagar before construction',
+        caption:
+          'Bare 1,800 sq.ft open terrace prior to LGSF frame and crane setup.',
+      },
+      {
+        url: '/images/projects/highrise-gym-tnagar/frame-erection.jpg',
+        alt: 'LGSF steel frame and high-top roof trusses going up on the terrace',
+        caption:
+          'Galvanized steel framing and high-top roof trusses being erected on the terrace.',
+      },
+      {
+        url: '/images/projects/highrise-gym-tnagar/cladding-partitions.jpg',
+        alt: 'Cement-board wall enclosures and roof structure in progress',
+        caption:
+          'Cement-board enclosures and washroom core taking shape beneath the roof frame.',
+      },
+      {
+        url: '/images/projects/highrise-gym-tnagar/training-floor.jpg',
+        alt: 'Finished open training floor with artificial turf and utility core',
+        caption:
+          'Open CrossFit and strength training floor with cushioned artificial turf mat.',
+      },
+      {
+        url: '/images/projects/highrise-gym-tnagar/washroom.jpg',
+        alt: 'Completed tiled washroom inside the rooftop gym',
+        caption:
+          'Completed washroom with full-height tilework and ventilation.',
+      },
+      {
+        url: '/images/projects/highrise-gym-tnagar/vanity.jpg',
+        alt: 'Custom double-sink vanity with backlit mirrors in the gym washroom',
+        caption:
+          'Custom double-sink vanity and backlit LED mirrors.',
+      },
+    ],
+  },
+  {
     slug: 'urban-rooftop-studio-anna-nagar',
     title: 'Urban Rooftop Studio & Workspace',
     status: 'Concept Design',

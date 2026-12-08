@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -43,9 +44,27 @@ export async function generateMetadata({
   };
 }
 
-export default async function ProjectMonographPage({
+export default function ProjectMonographPage({
   params,
 }: PageProps<'/projects/[slug]'>) {
+  return (
+    <Suspense
+      fallback={
+        <div className="gd-container py-24 text-sm text-[var(--gd-ink-muted)]">
+          Loading project details...
+        </div>
+      }
+    >
+      <ProjectMonographContent params={params} />
+    </Suspense>
+  );
+}
+
+async function ProjectMonographContent({
+  params,
+}: {
+  params: PageProps<'/projects/[slug]'>['params'];
+}) {
   const { slug } = await params;
   const project = PROJECTS.find((p) => p.slug === slug);
 

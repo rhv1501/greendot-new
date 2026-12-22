@@ -290,10 +290,10 @@ export const PROJECTS: ProjectCaseStudy[] = [
     timelineDetail:
       'Area 1,200 sq.ft · Ceiling height 16 ft · Scope Turnkey interiors with mezzanine · Started 10 Aug 2026 · Handed over 20 Sep 2026',
     image: {
-      url: '/images/projects/magizh-clinic/cover.jpg',
-      alt: 'Magizh Multispeciality Clinic reception and fluted timber feature wall in Vadaperumbakkam, Chennai',
+      url: '/images/projects/magizh-clinic/maincover.jpg',
+      alt: 'Magizh Multispeciality Clinic finished reception desk, fluted timber feature wall with Magizh logo, and linear LED lighting',
       caption:
-        'Reception desk and vertical fluted timber feature wall with concealed LED lighting.',
+        'Finished reception desk and fluted timber feature wall with the Magizh logo and linear LED lighting.',
     },
     problem:
       'The client needed a fully working multispeciality clinic for Vadaperumbakkam, Madhavaram—where residents previously had no quick access to medical support nearby—in a building that was an empty shell. Every room, service, and finish had to be planned and built within a fixed 45-day timeline.',
@@ -322,58 +322,64 @@ export const PROJECTS: ProjectCaseStudy[] = [
     },
     gallery: [
       {
-        url: '/images/projects/magizh-clinic/floor-plan.jpg',
-        alt: 'Magizh Multispeciality Clinic architectural floor plan and AERB X-ray room layout',
-        caption:
-          'Clinic floor plan: reception, consultation rooms, physio, procedure room, pharmacy, and lead-shielded X-ray suite.',
-      },
-      {
-        url: '/images/projects/magizh-clinic/reception-spec-sheet.jpg',
-        alt: 'Magizh Multispeciality Clinic reception fluted panel and LED specification sheet',
-        caption:
-          'Reception feature wall specification: fluted panels with concealed 3000K aluminium LED profiles.',
-      },
-      {
         url: '/images/projects/magizh-clinic/site-shell-steel.jpg',
-        alt: 'Empty 16 ft shell with fabricated mild-steel mezzanine beams on site',
+        alt: 'Empty 16 ft shell with fabricated mild-steel mezzanine sections placed on the floor',
         caption:
-          'Empty 1,200 sq.ft shell with fabricated mild-steel (MS) mezzanine sections arriving on site.',
-      },
-      {
-        url: '/images/projects/magizh-clinic/steel-delivery-shell.jpg',
-        alt: 'MS mezzanine steel members staged inside the clinic shell',
-        caption:
-          'Custom mild-steel structural beams staged for mezzanine erection.',
+          'Empty 1,200 sq.ft shell with fabricated mild-steel (MS) mezzanine sections staged on the floor.',
       },
       {
         url: '/images/projects/magizh-clinic/partitions-mezzanine.jpg',
-        alt: 'Gypsum partitions and MS mezzanine staircase framing in progress',
+        alt: 'Assembled gypsum wall partition boards and MS mezzanine staircase framing',
         caption:
-          'MS mezzanine framing, staircase, and gypsum partition walls taking shape.',
+          'Gypsum wall partition boards assembled with MS mezzanine framing and staircase.',
       },
       {
-        url: '/images/projects/magizh-clinic/fluted-led-install.jpg',
-        alt: 'Fluted timber wall with vertical LED strip lighting installation',
+        url: '/images/projects/magizh-clinic/cover.jpg',
+        alt: 'Finished reception wall with Magizh logo, reception desk, and linear LED lighting',
         caption:
-          'Vertical LED strip lighting being fitted into the reception fluted wall.',
+          'Finished reception wall with the Magizh logo, custom reception counter, and suspended linear LED lighting.',
       },
       {
-        url: '/images/projects/magizh-clinic/joinery-level-check.jpg',
-        alt: 'Spirit level alignment check on fluted timber paneling',
+        url: '/images/projects/magizh-clinic/waiting-lobby-entrance.jpg',
+        alt: 'Finished waiting lobby looking toward the reception counter and glass entrance doors',
         caption:
-          'Precision spirit-level alignment check during fluted panel installation.',
+          'Finished waiting lobby with reception counter, fluted wainscoting, and frameless glass entrance.',
       },
       {
-        url: '/images/projects/magizh-clinic/reception-fluted-wall.jpg',
-        alt: 'Installed fluted timber reception wall with concealed LED strips and Magizh logo',
+        url: '/images/projects/magizh-clinic/waiting-lobby-overview.jpg',
+        alt: 'High-angle view of the finished waiting lobby and reception desk from the mezzanine stairs',
         caption:
-          'On-site installation of the fluted timber reception feature wall and integrated LED strips.',
+          'Overhead view of the finished 15-seat waiting lobby and reception desk from the mezzanine staircase.',
       },
       {
-        url: '/images/projects/magizh-clinic/exterior-signage.jpg',
-        alt: 'Illuminated Magizh Multispeciality Clinic exterior signage at dusk',
+        url: '/images/projects/magizh-clinic/waiting-corridor-doors.jpg',
+        alt: 'Finished waiting area with procedure and consultation room doors and fluted wall paneling',
         caption:
-          'Exterior signage installation ahead of clinic launch in Vadaperumbakkam.',
+          'Finished waiting area with fluted timber wainscoting and access to procedure and consultation rooms.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/mezzanine-staircase-finished.jpg',
+        alt: 'Finished MS mezzanine staircase with fluted risers and waiting area',
+        caption:
+          'Finished MS mezzanine staircase with fluted risers leading to the upper lab and admin rooms.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/entrance-glass-doors.jpg',
+        alt: 'Finished frameless glass entrance doors with timber pelmet',
+        caption:
+          'Finished frameless glass double-door entrance with warm timber pelmet.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/lab-room-finished.jpg',
+        alt: 'Finished mezzanine diagnostic lab room with custom cabinetry, sink, and AC',
+        caption:
+          'Finished mezzanine diagnostic lab with custom cabinetry, sink, equipment counters, and air conditioning.',
+      },
+      {
+        url: '/images/projects/magizh-clinic/exterior-signage-finished.jpg',
+        alt: 'Finished exterior facade with illuminated Magizh Multispeciality Clinic signage',
+        caption:
+          'Finished exterior facade and illuminated Magizh Multispeciality Clinic signage in Vadaperumbakkam.',
       },
     ],
   },

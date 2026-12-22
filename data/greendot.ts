@@ -291,9 +291,9 @@ export const PROJECTS: ProjectCaseStudy[] = [
       'Area 1,200 sq.ft · Ceiling height 16 ft · Scope Turnkey interiors with mezzanine · Started 10 Aug 2026 · Handed over 20 Sep 2026',
     image: {
       url: '/images/projects/magizh-clinic/maincover.jpg',
-      alt: 'Magizh Multispeciality Clinic finished reception desk, fluted timber feature wall with Magizh logo, and linear LED lighting',
+      alt: 'Magizh Multispeciality Clinic exterior facade and illuminated signage in Vadaperumbakkam, Chennai',
       caption:
-        'Finished reception desk and fluted timber feature wall with the Magizh logo and linear LED lighting.',
+        'Finished exterior facade and illuminated Magizh Multispeciality Clinic signage in Vadaperumbakkam, Chennai.',
     },
     problem:
       'The client needed a fully working multispeciality clinic for Vadaperumbakkam, Madhavaram—where residents previously had no quick access to medical support nearby—in a building that was an empty shell. Every room, service, and finish had to be planned and built within a fixed 45-day timeline.',
